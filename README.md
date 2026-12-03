@@ -92,7 +92,7 @@ Los números de la operación tienen dos cortes: **26 de noviembre**, el de la p
 | Operación | Capturas del observatorio de calidad, acumuladas | 591,966 |
 | Operación | Descuadres entre órdenes y cuentas | 0 |
 | Ingeniería | Pruebas automáticas, más 17 verificaciones | 715 |
-| Ingeniería | Líneas de Python y de TypeScript y CSS, sin contar las vacías | 11,538 y 5,272 |
+| Ingeniería | Líneas de Python y de TypeScript y CSS, sin contar las vacías | 11,650 y 5,272 |
 | Ingeniería | Rutas de la API y tablas en SQLite | 40 y 17 |
 | Ingeniería | Vistas del panel | 11 |
 | Ingeniería | Corridas en vivo y replays guardados | 50 y 204 |
@@ -103,33 +103,9 @@ Los números de la operación tienen dos cortes: **26 de noviembre**, el de la p
 
 Es un agente que trabaja solo: vigila, decide y opera con reglas que nadie se salta, ni el modelo ni el LLM.
 
-```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 34, "rankSpacing": 42}}}%%
-flowchart TB
-    subgraph DIA["Una vez al día, al cerrar la vela"]
-        direction LR
-        A["MEXC<br/>velas, libro y comisión"]:::dato --> B["Indicadores<br/>solo con velas cerradas"]:::dato
-        B --> C["Ridge: Bitcoin<br/>LSTM: los otros 39"]:::modelo
-        C --> D["LLM local con Ollama<br/>propone con su porqué"]:::modelo
-    end
-    subgraph REGLAS["Reglas fijas, sin IA"]
-        direction LR
-        E["Motor de riesgo y<br/>máquina del tiempo"]:::riesgo -- "veto" --> F["Registro<br/>con su motivo"]:::dato
-    end
-    subgraph SEG["Cada segundo"]
-        direction LR
-        G["Paper<br/>el reflejo compra y vende"]:::opera -- "repite con topes" --> H["Real<br/>cuenta Spot de MEXC"]:::opera
-    end
-    DIA -- "propuesta" --> REGLAS
-    REGLAS -- "aprobada" --> SEG
-    style DIA fill:none,stroke:#7d90a6,stroke-dasharray:4 4
-    style REGLAS fill:none,stroke:#7d90a6,stroke-dasharray:4 4
-    style SEG fill:none,stroke:#7d90a6,stroke-dasharray:4 4
-    classDef dato fill:#0f1b2b,stroke:#7d90a6,color:#e8eef5
-    classDef modelo fill:#0f1b2b,stroke:#5fc9dc,color:#e8eef5
-    classDef riesgo fill:#1d1a10,stroke:#e5be72,color:#f6e7c4
-    classDef opera fill:#10231f,stroke:#5fc9dc,color:#e8eef5
-```
+<p align="center">
+  <img src="assets/readme/flujo.svg" width="100%" alt="De la vela a la orden. Una vez al día: MEXC, indicadores, Ridge y LSTM, y el LLM local, que propone. Reglas fijas: motor de riesgo y máquina del tiempo, que aprueban o vetan. Cada segundo: el reflejo, Paper y la Real, que repite con topes.">
+</p>
 
 | Ingrediente | Qué significa | Con números |
 | --- | --- | --- |
@@ -652,20 +628,9 @@ La MLP grande con *dropout* quedó un poco abajo de Ridge, pero es un diagnósti
 
 **Ridge** se resuelve con una fórmula. **Las redes** aprenden a prueba y error: pronostican, miden su error, calculan con retropropagación cuánto influyó cada peso y lo corrigen un poco; Adam decide el tamaño de cada corrección.
 
-```mermaid
-flowchart LR
-    A["Lote de ejemplos<br/>20 días cada uno"]:::dato --> B["Pronóstico ŷ"]:::modelo
-    B --> C["Error cuadrático<br/>(ŷ − y)²"]:::riesgo
-    C --> D["Retropropagación<br/>culpa de cada peso"]:::modelo
-    D --> E["Adam corrige<br/>los pesos"]:::modelo
-    E --> B
-    E --> F{"¿La validación<br/>sigue mejorando?"}:::riesgo
-    F -- "sí" --> A
-    F -- "no, 25 u 8 épocas" --> G["Se queda con los<br/>mejores pesos"]:::dato
-    classDef dato fill:#0f1b2b,stroke:#7d90a6,color:#e8eef5
-    classDef modelo fill:#0f1b2b,stroke:#5fc9dc,color:#e8eef5
-    classDef riesgo fill:#1d1a10,stroke:#e5be72,color:#f6e7c4
-```
+<p align="center">
+  <img src="assets/readme/aprendizaje.svg" width="100%" alt="Cómo aprende una red: lote, pronóstico, error, retropropagación y Adam. Al terminar cada época se mide la validación; si no mejora en 25 épocas (Bitcoin) u 8 (cartera), regresa a los mejores pesos.">
+</p>
 
 | Ajuste | Redes de Bitcoin (T4) | Redes de la cartera |
 | --- | --- | --- |
@@ -1009,38 +974,9 @@ Tiene dos velocidades: un **cerebro lento**, una vez al día por activo, y un **
 | 5 | Si aprueba, arma la compra por 24 horas y guarda todo en una transacción | `bot/agent.py` | Una vez al día |
 | 6 | Revisa las condiciones en vivo, compra, y vigila stop, objetivo y stop móvil | Reflejo | **Cada segundo** |
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"actorBkg": "#0f1b2b", "actorBorder": "#5fc9dc", "actorTextColor": "#e8eef5", "actorLineColor": "#7d90a6", "signalColor": "#6e8299", "signalTextColor": "#6e8299", "labelBoxBkgColor": "#1d1a10", "labelBoxBorderColor": "#e5be72", "labelTextColor": "#f6e7c4", "loopTextColor": "#6e8299", "sequenceNumberColor": "#0a101a"}}}%%
-sequenceDiagram
-    autonumber
-    participant M as MEXC
-    participant A as Agente del activo
-    participant N as Modelo en NumPy
-    participant L as LLM local
-    participant R as Motor de riesgo
-    participant X as Reflejo
-    M->>A: 120 velas diarias cerradas
-    A->>A: valida orden, huecos, precios y antigüedad
-    A->>N: 20 días de entradas escaladas
-    N-->>A: rendimiento esperado y señal
-    A->>L: datos, señal y herramientas de solo lectura
-    L-->>A: propuesta en JSON con su porqué
-    A->>R: propuesta, cuenta y máquina del tiempo
-    alt veto
-        R-->>A: mantener, con el motivo escrito
-    else aprobada
-        R-->>A: monto, stop y objetivo
-        A->>X: compra armada por 24 horas
-        loop cada segundo
-            M->>X: mejor compra y mejor venta de los 40
-            X->>X: revisa 5 condiciones
-        end
-        X->>A: compra ejecutada en Paper
-        loop cada segundo
-            X->>X: stop, objetivo y stop móvil
-        end
-    end
-```
+<p align="center">
+  <img src="assets/readme/un_dia.svg" width="100%" alt="Un día de un activo en 14 pasos: velas, validación, pronóstico, propuesta del LLM, veto o aprobación del riesgo, compra armada, compra del reflejo y vigilancia de stop, objetivo y stop móvil.">
+</p>
 
 **Todo lo que tiene que cumplirse para comprar:**
 
@@ -1109,27 +1045,9 @@ Es el analista: explica y propone, **no manda**. Corre en la laptop con Ollama (
 
 Es código fijo (`bot/risk.py`), sin IA. Revisa en este orden y **se detiene en el primer motivo**, que queda escrito en la base:
 
-```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 460, "nodeSpacing": 24, "rankSpacing": 24}}}%%
-flowchart LR
-    P["Propuesta<br/>del LLM"]:::modelo --> REV
-    subgraph REV["Se detiene en la primera que falle"]
-        direction TB
-        A["1. Acción y activo permitidos"]:::riesgo --> B["2. Bot activo y dato de 26 h o menos"]:::riesgo
-        B --> C["3. Sin posición abierta"]:::riesgo
-        C --> D["4. Caída menor que 25 % y pérdida del día menor que 5 %"]:::riesgo
-        D --> E["5. Señal del modelo y ATR válido"]:::riesgo
-        E --> F["6. Máquina del tiempo arriba de 0 R"]:::riesgo
-        F --> G["7. Stop abajo del precio y objetivo arriba"]:::riesgo
-    end
-    REV -- "las 7 se cumplen" --> H["Compra armada<br/>con monto, stop y objetivo"]:::opera
-    REV -- "una falla" --> V["Veto: mantener<br/>con su motivo escrito"]:::dato
-    style REV fill:none,stroke:#7d90a6,stroke-dasharray:4 4
-    classDef dato fill:#0f1b2b,stroke:#7d90a6,color:#e8eef5
-    classDef modelo fill:#0f1b2b,stroke:#5fc9dc,color:#e8eef5
-    classDef riesgo fill:#1d1a10,stroke:#e5be72,color:#f6e7c4
-    classDef opera fill:#10231f,stroke:#5fc9dc,color:#e8eef5
-```
+<p align="center">
+  <img src="assets/readme/motor_riesgo.svg" width="100%" alt="Las siete reglas del motor de riesgo, en orden. En Paper en vivo vetó 5 compras por posición abierta y 70 por la máquina del tiempo.">
+</p>
 
 | Límite | Valor | Qué evita |
 | --- | --: | --- |
@@ -1218,20 +1136,9 @@ Negativo: con esa muestra, Kelly diría no apostar nada. Pero 14 operaciones son
 
 El reflejo no piensa: **vigila**. Una sola consulta trae la mejor compra y la mejor venta de los 40 pares, y revisar toda la cartera toma 2.4 ms.
 
-```mermaid
-flowchart LR
-    S(["Sin señal"]):::dato -- "el riesgo<br/>aprueba" --> A(["Compra<br/>armada"]):::riesgo
-    A -- "se cumplen<br/>las 5" --> E(["Espera<br/>en el libro"]):::modelo
-    E -- "deja de<br/>cumplirse una" --> A
-    E -- "la venta baja al límite:<br/>sin comisión" --> P(["En<br/>posición"]):::opera
-    E -- "pasan 30 min:<br/>compra al instante" --> P
-    A -- "termina<br/>el día" --> X(["Expirada:<br/>escribe qué faltó"]):::dato
-    P -- "stop, objetivo<br/>o stop móvil" --> F(["Vendida"]):::opera
-    classDef dato fill:#0f1b2b,stroke:#7d90a6,color:#e8eef5
-    classDef modelo fill:#0f1b2b,stroke:#5fc9dc,color:#e8eef5
-    classDef riesgo fill:#1d1a10,stroke:#e5be72,color:#f6e7c4
-    classDef opera fill:#10231f,stroke:#5fc9dc,color:#e8eef5
-```
+<p align="center">
+  <img src="assets/readme/reflejo.svg" width="100%" alt="Los estados de una compra: sin señal, compra armada, espera en el libro, en posición y vendida; o expirada, si termina el día sin cumplirse las condiciones.">
+</p>
 
 | Situación | Qué hace cada segundo |
 | --- | --- |
@@ -1289,20 +1196,9 @@ Son dos modos con el mismo cerebro: **Paper decide y ejecuta; Real repite**. El 
 | Stop y objetivo | Los vigila el reflejo | Los de Paper: cuando Paper vende, la Real vende lo que compró |
 | Órdenes enviadas al 2 de diciembre | 28 ejecutadas | **0** |
 
-```mermaid
-flowchart LR
-    P["Paper ejecuta<br/>una orden"]:::opera --> Q{"¿Modo?"}:::riesgo
-    Q -- apagada --> N["No hace nada"]:::dato
-    Q -- sombra --> S["MEXC valida la orden<br/>sin ejecutarla"]:::modelo
-    Q -- real --> T{"Topes y saldo<br/>50, 10 y 5 USDT"}:::riesgo
-    T -- no alcanza --> O["Omitida<br/>con su motivo"]:::dato
-    T -- alcanza --> E["Orden MARKET<br/>con id astro + número"]:::opera
-    E --> C["Se consulta por su id<br/>hasta tener respuesta"]:::modelo
-    classDef dato fill:#0f1b2b,stroke:#7d90a6,color:#e8eef5
-    classDef modelo fill:#0f1b2b,stroke:#5fc9dc,color:#e8eef5
-    classDef riesgo fill:#1d1a10,stroke:#e5be72,color:#f6e7c4
-    classDef opera fill:#10231f,stroke:#5fc9dc,color:#e8eef5
-```
+<p align="center">
+  <img src="assets/readme/cartera_real.svg" width="100%" alt="El camino de una orden real. Apagada, no hace nada; en sombra, MEXC la valida sin ejecutarla; en real, pasa por topes y saldo, sale a mercado y se consulta hasta tener respuesta.">
+</p>
 
 ### Cartera Real: tu cuenta Spot de MEXC
 
@@ -1352,43 +1248,9 @@ El **observatorio** (en Estrategia) vigila la calidad sin tocar el bot: predicci
 
 ## Arquitectura
 
-```mermaid
-flowchart TB
-    subgraph NAV["Navegador"]
-        UI["Panel React y TypeScript<br/>9 pestañas, Real y Asistente"]:::modelo
-    end
-    subgraph LAP["Laptop, solo 127.0.0.1"]
-        API["API FastAPI<br/>40 rutas, 35 con sesión"]:::modelo
-        CAR["Cartera<br/>40 agentes independientes"]:::opera
-        CER["Cerebro diario<br/>datos, modelo, LLM y riesgo"]:::riesgo
-        REF["Reflejo<br/>cada segundo"]:::riesgo
-        REAL["Cartera Real<br/>apagada por omisión"]:::opera
-        OBS["Observatorio<br/>solo observa"]:::dato
-        DB[("SQLite<br/>17 tablas")]:::dato
-        MOD["models/<br/>Ridge y LSTM en NumPy"]:::modelo
-        OLL["Ollama<br/>qwen3 4b, local"]:::modelo
-    end
-    MEXC["MEXC Spot<br/>velas, libro, cuenta y órdenes"]:::dato
-    UI -- "sesión HttpOnly" --> API
-    API --> CAR
-    CAR --> CER
-    CAR --> REF
-    CER --> MOD
-    CER -- "gateway con clave" --> OLL
-    CER --> DB
-    REF --> DB
-    REF --> OBS
-    DB --> REAL
-    MEXC -- "velas diarias" --> CER
-    MEXC -- "libro, cada segundo" --> REF
-    REAL -- "órdenes firmadas, con topes" --> MEXC
-    style NAV fill:none,stroke:#7d90a6,stroke-dasharray:4 4
-    style LAP fill:none,stroke:#7d90a6,stroke-dasharray:4 4
-    classDef dato fill:#0f1b2b,stroke:#7d90a6,color:#e8eef5
-    classDef modelo fill:#0f1b2b,stroke:#5fc9dc,color:#e8eef5
-    classDef riesgo fill:#1d1a10,stroke:#e5be72,color:#f6e7c4
-    classDef opera fill:#10231f,stroke:#5fc9dc,color:#e8eef5
-```
+<p align="center">
+  <img src="assets/readme/arquitectura.svg" width="100%" alt="Arquitectura: panel, API FastAPI y cartera de 40 agentes; cerebro diario con los modelos y Ollama, reflejo, SQLite, observatorio y cartera Real. MEXC Spot es el único servicio externo.">
+</p>
 
 **Lo que sostiene el diseño:**
 
@@ -1817,7 +1679,7 @@ Lista de verificación de la rúbrica: las claves no están en el repositorio ni
 
 | Versión | Fecha | Avances |
 | --- | --- | --- |
-| 1.3 | 2026-12-03 | README completo con portada, gráficas generadas desde los datos del proyecto, los dos modelos por dentro, resultados al 2 de diciembre, preguntas y respuestas y glosario. |
+| 1.3 | 2026-12-03 | README completo con portada, gráficas y diagramas generados desde los datos del proyecto, los dos modelos por dentro, resultados al 2 de diciembre, preguntas y respuestas y glosario. |
 | 1.2 | 2026-11-27 | Mercado como terminal: velas con bandas de Bollinger, cierres atípicos, SMA 20 y EMA 20; paneles de RSI, MACD, ATR y volatilidad con su nombre; cruz con fecha y valores en cada vela; rangos de 1 mes a todo el historial (desde 2019 en BTC); vela en curso al precio en vivo en 1 día, 5 min y 1 h; franja con los indicadores que usa el bot. CI en GitHub. |
 | 1.1 | 2026-11-27 | Modelo de la cartera entrenado en una GPU Tesla T4 con su propio notebook; queda como evidencia porque su replay en VA fue mixto. Vista Real con el circuito de la orden (Paper → topes → MEXC Spot), las compras que alcanza el saldo y el resultado de la prueba de la clave junto a su botón. `replay.py --modelo-cartera` compara modelos sin tocar el activo. |
 | 1.0 | 2026-11-26 | Cartera Real: repite en la cuenta Spot de MEXC lo que Paper ejecuta, con topes en USDT, modo sombra y confirmación escrita. Selector Paper / Real en la cabecera y vista Real con el mismo tablero que Paper: saldo de MEXC, activos de la cuenta y órdenes reales. |
@@ -1961,7 +1823,7 @@ astrolabio/
 | [`docs/LOGOS_ACTIVOS.md`](docs/LOGOS_ACTIVOS.md) | Los logos de los activos |
 | [`AGENTS.md`](AGENTS.md) | Reglas del proyecto |
 
-Las gráficas de este README salen de los archivos del proyecto: `models/`, `config/` y `assets/readme/datos.json`, sin red ni claves. Para regenerarlas:
+Las gráficas y los diagramas de este README salen de los archivos del proyecto: `models/`, `config/` y `assets/readme/datos.json`, sin red ni claves. Para regenerarlas:
 
 ```bash
 .venv\Scripts\python scripts\graficas_readme.py

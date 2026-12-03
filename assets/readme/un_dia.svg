@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 828" width="960" height="828" role="img" aria-labelledby="t d">
+<title id="t">Un día de un activo</title><desc id="d">MEXC da 120 velas cerradas; el agente las valida, el modelo pronostica, el LLM propone y el motor de riesgo veta o aprueba. Si aprueba, el reflejo revisa 5 condiciones cada segundo, compra en Paper y vigila stop, objetivo y stop móvil.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="826" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">Un día de un activo</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Del cierre de la vela a la venta: quién habla con quién y en qué orden</text>
+<line x1="92.0" y1="134.0" x2="92.0" y2="800.0" stroke="#22324a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="247.0" y1="134.0" x2="247.0" y2="800.0" stroke="#22324a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="402.0" y1="134.0" x2="402.0" y2="800.0" stroke="#22324a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="557.0" y1="134.0" x2="557.0" y2="800.0" stroke="#22324a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="712.0" y1="134.0" x2="712.0" y2="800.0" stroke="#22324a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="867.0" y1="134.0" x2="867.0" y2="800.0" stroke="#22324a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="26" y="92" width="132" height="42" rx="12" fill="#101b29" stroke="#7d90a6" stroke-width="1.8"/><text x="92.0" y="118.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">MEXC</text>
+<rect x="181" y="92" width="132" height="42" rx="12" fill="#10231f" stroke="#39d098" stroke-width="1.8"/><text x="247.0" y="118.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Agente</text>
+<rect x="336" y="92" width="132" height="42" rx="12" fill="#101b29" stroke="#5fc9dc" stroke-width="1.8"/><text x="402.0" y="118.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Modelo</text>
+<rect x="491" y="92" width="132" height="42" rx="12" fill="#101b29" stroke="#5fc9dc" stroke-width="1.8"/><text x="557.0" y="118.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">LLM local</text>
+<rect x="646" y="92" width="132" height="42" rx="12" fill="#1d1a10" stroke="#e5be72" stroke-width="1.8"/><text x="712.0" y="118.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Motor de riesgo</text>
+<rect x="801" y="92" width="132" height="42" rx="12" fill="#10231f" stroke="#39d098" stroke-width="1.8"/><text x="867.0" y="118.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Reflejo</text>
+<path d="M92.0 170.0L238.0 170.0" fill="none" stroke="#7d90a6" stroke-width="2" stroke-linejoin="round"/><path d="M247.0 170.0L238.0 175.5L238.0 164.5Z" fill="#7d90a6"/>
+<rect x="99.5" y="147.0" width="140.0" height="21.0" rx="4" fill="#0a101a"/><text x="169.5" y="162.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">120 velas cerradas</text>
+<circle cx="92.0" cy="170.0" r="10" fill="#7d90a6"/>
+<text x="92.0" y="174.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">1</text>
+<path d="M247.0 206.0L277.0 206.0L277.0 224.0L258.0 224.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M249.0 224.0L258.0 218.5L258.0 229.5Z" fill="#39d098"/>
+<rect x="282.0" y="205.0" width="308.0" height="21.0" rx="4" fill="#0a101a"/><text x="289.0" y="220.0" fill="#eef4f8" font-size="14" text-anchor="start" font-weight="400">valida orden, huecos, precios y antigüedad</text>
+<circle cx="247.0" cy="206.0" r="10" fill="#39d098"/>
+<text x="247.0" y="210.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">2</text>
+<path d="M247.0 252.0L393.0 252.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M402.0 252.0L393.0 257.5L393.0 246.5Z" fill="#39d098"/>
+<rect x="258.0" y="229.0" width="133.0" height="21.0" rx="4" fill="#0a101a"/><text x="324.5" y="244.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">20 días escalados</text>
+<circle cx="247.0" cy="252.0" r="10" fill="#39d098"/>
+<text x="247.0" y="256.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">3</text>
+<path d="M402.0 288.0L256.0 288.0" fill="none" stroke="#5fc9dc" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M247.0 288.0L256.0 282.5L256.0 293.5Z" fill="#5fc9dc"/>
+<rect x="254.5" y="265.0" width="140.0" height="21.0" rx="4" fill="#0a101a"/><text x="324.5" y="280.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">pronóstico y señal</text>
+<circle cx="402.0" cy="288.0" r="10" fill="#5fc9dc"/>
+<text x="402.0" y="292.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">4</text>
+<path d="M247.0 324.0L548.0 324.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M557.0 324.0L548.0 329.5L548.0 318.5Z" fill="#39d098"/>
+<rect x="269.0" y="301.0" width="266.0" height="21.0" rx="4" fill="#0a101a"/><text x="402.0" y="316.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">datos y herramientas de solo lectura</text>
+<circle cx="247.0" cy="324.0" r="10" fill="#39d098"/>
+<text x="247.0" y="328.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">5</text>
+<path d="M557.0 360.0L256.0 360.0" fill="none" stroke="#5fc9dc" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M247.0 360.0L256.0 354.5L256.0 365.5Z" fill="#5fc9dc"/>
+<rect x="283.0" y="337.0" width="238.0" height="21.0" rx="4" fill="#0a101a"/><text x="402.0" y="352.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">propuesta en JSON, con su porqué</text>
+<circle cx="557.0" cy="360.0" r="10" fill="#5fc9dc"/>
+<text x="557.0" y="364.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">6</text>
+<path d="M247.0 396.0L703.0 396.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M712.0 396.0L703.0 401.5L703.0 390.5Z" fill="#39d098"/>
+<rect x="339.5" y="373.0" width="280.0" height="21.0" rx="4" fill="#0a101a"/><text x="479.5" y="388.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">propuesta, cuenta y máquina del tiempo</text>
+<circle cx="247.0" cy="396.0" r="10" fill="#39d098"/>
+<text x="247.0" y="400.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">7</text>
+<line x1="32.0" y1="428.0" x2="928.0" y2="428.0" stroke="#e5be72" stroke-width="1.2" stroke-dasharray="2 5" opacity=".7"/>
+<rect x="37.0" y="418.0" width="140.0" height="21.0" rx="4" fill="#0a101a"/><text x="44.0" y="433.0" fill="#e5be72" font-size="14" text-anchor="start" font-weight="400">Si una regla falla</text>
+<path d="M712.0 466.0L256.0 466.0" fill="none" stroke="#e5be72" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M247.0 466.0L256.0 460.5L256.0 471.5Z" fill="#e5be72"/>
+<rect x="364.0" y="443.0" width="231.0" height="21.0" rx="4" fill="#0a101a"/><text x="479.5" y="458.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">mantener, con el motivo escrito</text>
+<circle cx="712.0" cy="466.0" r="10" fill="#e5be72"/>
+<text x="712.0" y="470.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">8</text>
+<line x1="32.0" y1="496.0" x2="928.0" y2="496.0" stroke="#e5be72" stroke-width="1.2" stroke-dasharray="2 5" opacity=".7"/>
+<rect x="37.0" y="486.0" width="147.0" height="21.0" rx="4" fill="#0a101a"/><text x="44.0" y="501.0" fill="#e5be72" font-size="14" text-anchor="start" font-weight="400">Si todas se cumplen</text>
+<path d="M712.0 534.0L256.0 534.0" fill="none" stroke="#e5be72" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M247.0 534.0L256.0 528.5L256.0 539.5Z" fill="#e5be72"/>
+<rect x="395.5" y="511.0" width="168.0" height="21.0" rx="4" fill="#0a101a"/><text x="479.5" y="526.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">monto, stop y objetivo</text>
+<circle cx="712.0" cy="534.0" r="10" fill="#e5be72"/>
+<text x="712.0" y="538.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">9</text>
+<path d="M247.0 570.0L858.0 570.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M867.0 570.0L858.0 575.5L858.0 564.5Z" fill="#39d098"/>
+<rect x="459.0" y="547.0" width="196.0" height="21.0" rx="4" fill="#0a101a"/><text x="557.0" y="562.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">compra armada por 24 horas</text>
+<circle cx="247.0" cy="570.0" r="10" fill="#39d098"/>
+<text x="247.0" y="574.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">10</text>
+<line x1="32.0" y1="600.0" x2="928.0" y2="600.0" stroke="#e5be72" stroke-width="1.2" stroke-dasharray="2 5" opacity=".7"/>
+<rect x="37.0" y="590.0" width="252.0" height="21.0" rx="4" fill="#0a101a"/><text x="44.0" y="605.0" fill="#e5be72" font-size="14" text-anchor="start" font-weight="400">Cada segundo, con la compra armada</text>
+<path d="M92.0 638.0L858.0 638.0" fill="none" stroke="#7d90a6" stroke-width="2" stroke-linejoin="round"/><path d="M867.0 638.0L858.0 643.5L858.0 632.5Z" fill="#7d90a6"/>
+<rect x="318.5" y="615.0" width="322.0" height="21.0" rx="4" fill="#0a101a"/><text x="479.5" y="630.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">mejor compra y mejor venta de los 40 activos</text>
+<circle cx="92.0" cy="638.0" r="10" fill="#7d90a6"/>
+<text x="92.0" y="642.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">11</text>
+<path d="M867.0 668.0L837.0 668.0L837.0 686.0L856.0 686.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M865.0 686.0L856.0 691.5L856.0 680.5Z" fill="#39d098"/>
+<rect x="678.0" y="667.0" width="154.0" height="21.0" rx="4" fill="#0a101a"/><text x="825.0" y="682.0" fill="#eef4f8" font-size="14" text-anchor="end" font-weight="400">revisa 5 condiciones</text>
+<circle cx="867.0" cy="668.0" r="10" fill="#39d098"/>
+<text x="867.0" y="672.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">12</text>
+<path d="M867.0 710.0L256.0 710.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M247.0 710.0L256.0 704.5L256.0 715.5Z" fill="#39d098"/>
+<rect x="462.5" y="687.0" width="189.0" height="21.0" rx="4" fill="#0a101a"/><text x="557.0" y="702.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">compra ejecutada en Paper</text>
+<circle cx="867.0" cy="710.0" r="10" fill="#39d098"/>
+<text x="867.0" y="714.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">13</text>
+<line x1="32.0" y1="740.0" x2="928.0" y2="740.0" stroke="#e5be72" stroke-width="1.2" stroke-dasharray="2 5" opacity=".7"/>
+<rect x="37.0" y="730.0" width="273.0" height="21.0" rx="4" fill="#0a101a"/><text x="44.0" y="745.0" fill="#e5be72" font-size="14" text-anchor="start" font-weight="400">Cada segundo, con la posición abierta</text>
+<path d="M867.0 772.0L837.0 772.0L837.0 790.0L856.0 790.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M865.0 790.0L856.0 795.5L856.0 784.5Z" fill="#39d098"/>
+<rect x="580.0" y="771.0" width="252.0" height="21.0" rx="4" fill="#0a101a"/><text x="825.0" y="786.0" fill="#eef4f8" font-size="14" text-anchor="end" font-weight="400">vigila stop, objetivo y stop móvil</text>
+<circle cx="867.0" cy="772.0" r="10" fill="#39d098"/>
+<text x="867.0" y="776.5" fill="#06101a" font-size="12.5" text-anchor="middle" font-weight="700">14</text>
+</svg>

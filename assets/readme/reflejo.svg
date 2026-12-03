@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d">
+<title id="t">Los estados de una compra en el reflejo</title><desc id="d">Sin señal, compra armada, espera en el libro, en posición y vendida; si el día termina sin cumplirse las condiciones, queda expirada con lo que faltó.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="370" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">El reflejo, cada segundo</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Los seis estados de una compra, de la señal a la venta</text>
+<path d="M247.0 139.0L376.0 139.0" fill="none" stroke="#e5be72" stroke-width="2" stroke-linejoin="round"/><path d="M385.0 139.0L376.0 144.5L376.0 133.5Z" fill="#e5be72"/>
+<text x="316.0" y="129.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">el riesgo aprueba</text>
+<path d="M575.0 126.0L704.0 126.0" fill="none" stroke="#5fc9dc" stroke-width="2" stroke-linejoin="round"/><path d="M713.0 126.0L704.0 131.5L704.0 120.5Z" fill="#5fc9dc"/>
+<text x="644.0" y="116.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">se cumplen las 5</text>
+<path d="M713.0 154.0L584.0 154.0" fill="none" stroke="#7d90a6" stroke-width="2" stroke-linejoin="round"/><path d="M575.0 154.0L584.0 148.5L584.0 159.5Z" fill="#7d90a6"/>
+<text x="644.0" y="174.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">si una falla</text>
+<path d="M808.0 174.0L808.0 259.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M808.0 268.0L802.5 259.0L813.5 259.0Z" fill="#39d098"/>
+<text x="794.0" y="214.0" fill="#b4c2d0" font-size="14" text-anchor="end" font-weight="400">la venta baja al límite: sin comisión</text>
+<text x="794.0" y="236.0" fill="#b4c2d0" font-size="14" text-anchor="end" font-weight="400">o a los 30 min: compra al instante</text>
+<path d="M430.0 174.0L430.0 222.0L152.0 222.0L152.0 259.0" fill="none" stroke="#7d90a6" stroke-width="2" stroke-linejoin="round"/><path d="M152.0 268.0L146.5 259.0L157.5 259.0Z" fill="#7d90a6"/>
+<rect x="235.0" y="212.0" width="112.0" height="21.0" rx="4" fill="#0a101a"/><text x="291.0" y="227.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">termina el día</text>
+<path d="M713.0 303.0L584.0 303.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M575.0 303.0L584.0 297.5L584.0 308.5Z" fill="#39d098"/>
+<text x="644.0" y="293.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">stop, objetivo</text>
+<text x="644.0" y="324.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">o stop móvil</text>
+<rect x="57" y="104" width="190" height="70" rx="12" fill="#101b29" stroke="#7d90a6" stroke-width="1.8"/><text x="152.0" y="134.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Sin señal</text><text x="152.0" y="154.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">espera otra vela</text>
+<rect x="385" y="104" width="190" height="70" rx="12" fill="#1d1a10" stroke="#e5be72" stroke-width="1.8"/><text x="480.0" y="134.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Compra armada</text><text x="480.0" y="154.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">vale 24 horas</text>
+<rect x="713" y="104" width="190" height="70" rx="12" fill="#101b29" stroke="#5fc9dc" stroke-width="1.8"/><text x="808.0" y="134.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Espera en el libro</text><text x="808.0" y="154.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">a su precio límite</text>
+<rect x="713" y="268" width="190" height="70" rx="12" fill="#10231f" stroke="#39d098" stroke-width="1.8"/><text x="808.0" y="298.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">En posición</text><text x="808.0" y="318.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">la vigila cada segundo</text>
+<rect x="385" y="268" width="190" height="70" rx="12" fill="#10231f" stroke="#39d098" stroke-width="1.8"/><text x="480.0" y="298.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Vendida</text><text x="480.0" y="318.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">con su resultado</text>
+<rect x="57" y="268" width="190" height="70" rx="12" fill="#101b29" stroke="#7d90a6" stroke-width="1.8"/><text x="152.0" y="298.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Expirada</text><text x="152.0" y="318.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">escribe qué faltó</text>
+</svg>

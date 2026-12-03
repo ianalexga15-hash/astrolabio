@@ -29,7 +29,9 @@ UNIVERSO = json.loads((RAIZ / 'config/universo.json').read_text(encoding='utf-8'
 
 FONDO, BORDE, REJA = '#0a101a', '#22324a', '#1b2839'
 LUZ, CENIZA, TENUE = '#eef4f8', '#b4c2d0', '#8395a9'
-ORO, CIAN, PIZARRA = '#e5be72', '#5fc9dc', '#7d90a6'
+ORO, CIAN, PIZARRA, VERDE = '#e5be72', '#5fc9dc', '#7d90a6', '#39d098'
+RELLENO = {PIZARRA: '#101b29', CIAN: '#101b29', ORO: '#1d1a10', VERDE: '#10231f'}
+CORRE = '.corre{stroke-dasharray:7 6;animation:corre 1.1s linear infinite}@keyframes corre{to{stroke-dashoffset:-13}}@media (prefers-reduced-motion:reduce){.corre{animation:none}}'
 MESES = 'ene feb mar abr may jun jul ago sep oct nov dic'.split()
 
 
@@ -397,6 +399,137 @@ def sesgo_varianza():
     svg('sesgo_varianza', 960, 490, 'Sesgo y varianza de los modelos de Bitcoin', 'Ridge con alfa 1000 tiene error cuadrático 5.550e-4 y varianza 4.40e-6, menos que la regresión lineal sin regularizar (5.608e-4 y 8.22e-6).', c)
 
 
+# Diagramas: cajas, flechas y rótulos
+def nodo(x, y, w, h, renglones, color=PIZARRA):
+    """Caja con el primer renglón en negritas y los demás como detalle."""
+    arriba = y + h / 2 - 10 * (len(renglones) - 1) + 5.5
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{RELLENO[color]}" stroke="{color}" stroke-width="1.8"/>'
+            + ''.join(texto(x + w / 2, arriba + 20 * i, s, CENIZA if i else LUZ, 14 if i else 16, 'middle', 400 if i else 600) for i, s in enumerate(renglones)))
+
+
+def flecha(*puntos, color=PIZARRA, extra=''):
+    """Línea quebrada con punta en el último punto."""
+    (x0, y0), (x1, y1) = puntos[-2:]
+    largo = math.hypot(x1 - x0, y1 - y0)
+    ux, uy = (x1 - x0) / largo, (y1 - y0) / largo
+    bx, by = x1 - 9 * ux, y1 - 9 * uy
+    d = 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in [*puntos[:-1], (bx, by)])
+    return (f'<path d="{d}" fill="none" stroke="{color}" stroke-width="2" stroke-linejoin="round"{extra}/>'
+            f'<path d="M{x1:.1f} {y1:.1f}L{bx - 5.5 * uy:.1f} {by + 5.5 * ux:.1f}L{bx + 5.5 * uy:.1f} {by - 5.5 * ux:.1f}Z" fill="{color}"/>')
+
+
+def rotulo(x, y, s, color=CENIZA, ancla='middle'):
+    """Texto que tapa lo que tenga detrás, para ponerlo sobre una línea."""
+    w = 7 * len(s) + 14
+    return caja({'middle': x - w / 2, 'start': x - 7, 'end': x - w + 7}[ancla], y - 15, w, 21, FONDO, 4) + texto(x, y, s, color, 14, ancla)
+
+
+def marco(x, y, w, h, titulo):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="none" stroke="{BORDE}" stroke-width="1.5" stroke-dasharray="5 6"/>' + texto(x + 20, y + 24, titulo, TENUE, 14)
+
+
+def flujo():
+    corre = ' class="corre"'
+    c = encabezado('De la vela a la orden', 'Decide una vez al día, con reglas que nadie se salta, y vigila cada segundo')
+    c += [marco(32, 92, 896, 122, 'Una vez al día, al cerrar la vela'), marco(32, 268, 620, 122, 'Reglas fijas, sin IA'), marco(32, 444, 896, 122, 'Cada segundo')]
+    c += [flecha((813, 196), (813, 241), (250, 241), (250, 306), color=CIAN, extra=corre), rotulo(520, 246, 'propuesta en JSON, con su porqué'),
+          flecha((502, 372), (502, 417), (250, 417), (250, 482), color=ORO, extra=corre), rotulo(376, 422, 'aprobada'),
+          flecha((652, 339), (738, 339)), rotulo(695, 328, 'veto')]
+    for i, (renglones, color) in enumerate(((['MEXC', 'velas, libro y comisión'], PIZARRA), (['Indicadores', 'solo con velas cerradas'], PIZARRA), (['Ridge y LSTM', 'Bitcoin y los otros 39'], CIAN), (['LLM local', 'propone y lo explica'], CIAN))):
+        c.append(nodo(52 + 222 * i, 130, 190, 66, renglones, color))
+        if i:
+            c.append(flecha((20 + 222 * i, 163), (52 + 222 * i, 163)))
+    c += [nodo(52, 306, 250, 66, ['Motor de riesgo', 'límites que el LLM no toca'], ORO), flecha((302, 339), (372, 339), color=ORO), nodo(372, 306, 260, 66, ['Máquina del tiempo', '10,000 futuros de 60 días'], ORO), nodo(738, 306, 190, 66, ['Registro', 'mantener, con su motivo']),
+          nodo(52, 482, 250, 66, ['Reflejo', 'revisa los 40 activos en 2.4 ms'], VERDE), flecha((302, 515), (366, 515), color=VERDE), nodo(366, 482, 240, 66, ['Paper', 'compra y vende, en virtual'], VERDE), flecha((606, 515), (668, 515), color=VERDE),
+          nodo(668, 482, 240, 66, ['Real', 'repite en MEXC Spot, con topes'], VERDE)]
+    svg('flujo', 960, 592, 'De la vela a la orden', 'Una vez al día los datos de MEXC pasan por indicadores, modelos y LLM; el motor de riesgo y la máquina del tiempo vetan o aprueban; cada segundo el reflejo ejecuta en Paper y la Real lo repite.', c, CORRE)
+
+
+def aprendizaje():
+    c = encabezado('Cómo aprende una red', 'Pronostica, mide su error, corrige sus pesos y repite, hasta que la validación deja de mejorar')
+    c += [flecha((852, 126), (852, 100), (108, 100), (108, 126)), rotulo(480, 105, 'siguiente lote'), flecha((852, 210), (852, 294), (630, 294)), rotulo(741, 299, 'termina la época'),
+          flecha((330, 294), (108, 294), (108, 210), color=CIAN), rotulo(219, 299, 'sí: otra época'), flecha((480, 326), (480, 376), color=VERDE), texto(496, 356, 'no, en 25 épocas (Bitcoin) u 8 (cartera)', CENIZA, 14)]
+    for i, (renglones, color) in enumerate(((['Lote', '64 o 256 ejemplos', 'de 20 días'], PIZARRA), (['Pronóstico ŷ', 'con los pesos', 'de ese momento'], CIAN), (['Error', '(ŷ − y)²', 'contra lo que pasó'], ORO), (['Retropropagación', 'cuánta culpa tiene', 'cada peso'], CIAN), (['Adam', 'corrige un poco', 'cada peso'], CIAN))):
+        c.append(nodo(32 + 186 * i, 126, 152, 84, renglones, color))
+        if i:
+            c.append(flecha((186 * i - 2, 168), (32 + 186 * i, 168)))
+    c += [nodo(330, 262, 300, 64, ['¿Mejora la validación?', 'se mide al terminar cada época'], ORO), nodo(330, 376, 300, 64, ['Regresa a los mejores pesos', 'los de su mejor época'], VERDE)]
+    svg('aprendizaje', 960, 466, 'Cómo aprende una red', 'Un lote de ejemplos da un pronóstico; con el error, la retropropagación y Adam corrigen los pesos. Al terminar la época se mide la validación: si mejora, sigue; si no mejora en 25 u 8 épocas, regresa a los mejores pesos.', c)
+
+
+def un_dia():
+    carriles = [('MEXC', PIZARRA), ('Agente', VERDE), ('Modelo', CIAN), ('LLM local', CIAN), ('Motor de riesgo', ORO), ('Reflejo', VERDE)]
+    fx = lambda i: 92 + 155 * i
+    c = encabezado('Un día de un activo', 'Del cierre de la vela a la venta: quién habla con quién y en qué orden')
+    c += [linea(fx(i), 134, fx(i), 800, BORDE, 1.5, ' stroke-dasharray="4 5"') for i in range(6)] + [nodo(fx(i) - 66, 92, 132, 42, [n], color) for i, (n, color) in enumerate(carriles)]
+    pasos = [(0, 1, '120 velas cerradas', 170), (1, 1, 'valida orden, huecos, precios y antigüedad', 206), (1, 2, '20 días escalados', 252), (2, 1, 'pronóstico y señal', 288), (1, 3, 'datos y herramientas de solo lectura', 324),
+             (3, 1, 'propuesta en JSON, con su porqué', 360), (1, 4, 'propuesta, cuenta y máquina del tiempo', 396), ('Si una regla falla', 428), (4, 1, 'mantener, con el motivo escrito', 466), ('Si todas se cumplen', 496), (4, 1, 'monto, stop y objetivo', 534),
+             (1, 5, 'compra armada por 24 horas', 570), ('Cada segundo, con la compra armada', 600), (0, 5, 'mejor compra y mejor venta de los 40 activos', 638), (5, 5, 'revisa 5 condiciones', 668), (5, 1, 'compra ejecutada en Paper', 710),
+             ('Cada segundo, con la posición abierta', 740), (5, 5, 'vigila stop, objetivo y stop móvil', 772)]
+    n = 0
+    for p in pasos:
+        if len(p) == 2:
+            c += [linea(32, p[1], 928, p[1], ORO, 1.2, ' stroke-dasharray="2 5" opacity=".7"'), rotulo(44, p[1] + 5, p[0], ORO, 'start')]
+            continue
+        a, b, s, y = p
+        n += 1
+        if a == b:
+            x, lado = fx(a), -1 if a == 5 else 1
+            c += [flecha((x, y), (x + 30 * lado, y), (x + 30 * lado, y + 18), (x + 2 * lado, y + 18), color=carriles[a][1]), rotulo(x + 42 * lado, y + 14, s, LUZ, 'start' if lado > 0 else 'end')]
+        else:
+            c += [flecha((fx(a), y), (fx(b), y), color=carriles[a][1], extra=' stroke-dasharray="6 5"' if b < a else ''), rotulo((fx(a) + fx(b)) / 2, y - 8, s, LUZ)]
+        c += [punto(fx(a), y, 10, carriles[a][1]), texto(fx(a), y + 4.5, str(n), '#06101a', 12.5, 'middle', 700)]
+    svg('un_dia', 960, 828, 'Un día de un activo', 'MEXC da 120 velas cerradas; el agente las valida, el modelo pronostica, el LLM propone y el motor de riesgo veta o aprueba. Si aprueba, el reflejo revisa 5 condiciones cada segundo, compra en Paper y vigila stop, objetivo y stop móvil.', c)
+
+
+def motor_riesgo():
+    e = DATOS['embudo']
+    reglas = [('Acción y activo permitidos', ''), ('Bot activo y dato de 26 h o menos', ''), ('Sin posición abierta', f"{e['rechazadas'] - e['rechazadas_maquina']} vetos"), ('Caída menor que 25 % y pérdida del día menor que 5 %', ''), ('Señal del modelo y ATR válido', ''),
+              ('Máquina del tiempo arriba de 0 R', f"{e['rechazadas_maquina']} vetos"), ('Stop abajo del precio y objetivo arriba', '')]
+    c = encabezado('El motor de riesgo', 'Se detiene en la primera regla que falle. Los vetos son los de Paper en vivo, al 2 de diciembre (observado)')
+    c += [nodo(32, 226, 170, 70, ['Propuesta', 'del LLM'], CIAN), flecha((202, 261), (250, 261), color=CIAN), f'<rect x="250" y="92" width="456" height="338" rx="12" fill="{RELLENO[ORO]}" stroke="{ORO}" stroke-width="1.8"/>']
+    for i, (s, vetos) in enumerate(reglas):
+        y = 100 + 46 * i
+        c += [punto(278, y + 23, 13, ORO), texto(278, y + 28, str(i + 1), '#06101a', 15, 'middle', 700), texto(304, y + 28, s, LUZ, 15), texto(690, y + 28, vetos, ORO, 15, 'end', 600)]
+        if i:
+            c.append(linea(264, y, 692, y, '#3a3320'))
+    c += [texto(838, 132, 'si las 7 se cumplen', CENIZA, 14, 'middle'), flecha((706, 188), (748, 188), color=VERDE), nodo(748, 144, 180, 88, ['Compra armada', 'con monto, stop', 'y objetivo'], VERDE),
+          texto(838, 284, 'si una falla', CENIZA, 14, 'middle'), flecha((706, 340), (748, 340)), nodo(748, 296, 180, 88, ['Veto: mantener', 'con su motivo', 'escrito'])]
+    svg('motor_riesgo', 960, 456, 'El motor de riesgo', 'Siete reglas en orden: acción y activo, bot activo y dato fresco, sin posición, caída y pérdida diaria, señal y ATR, máquina del tiempo, y stop y objetivo. Si todas se cumplen, arma la compra; si una falla, veta.', c)
+
+
+def reflejo():
+    c = encabezado('El reflejo, cada segundo', 'Los seis estados de una compra, de la señal a la venta')
+    c += [flecha((247, 139), (385, 139), color=ORO), texto(316, 129, 'el riesgo aprueba', CENIZA, 14, 'middle'), flecha((575, 126), (713, 126), color=CIAN), texto(644, 116, 'se cumplen las 5', CENIZA, 14, 'middle'),
+          flecha((713, 154), (575, 154)), texto(644, 174, 'si una falla', CENIZA, 14, 'middle'), flecha((808, 174), (808, 268), color=VERDE), texto(794, 214, 'la venta baja al límite: sin comisión', CENIZA, 14, 'end'), texto(794, 236, 'o a los 30 min: compra al instante', CENIZA, 14, 'end'),
+          flecha((430, 174), (430, 222), (152, 222), (152, 268)), rotulo(291, 227, 'termina el día'), flecha((713, 303), (575, 303), color=VERDE), texto(644, 293, 'stop, objetivo', CENIZA, 14, 'middle'), texto(644, 324, 'o stop móvil', CENIZA, 14, 'middle')]
+    c += [nodo(x - 95, y, 190, 70, r, color) for x, y, r, color in ((152, 104, ['Sin señal', 'espera otra vela'], PIZARRA), (480, 104, ['Compra armada', 'vale 24 horas'], ORO), (808, 104, ['Espera en el libro', 'a su precio límite'], CIAN),
+                                                                   (808, 268, ['En posición', 'la vigila cada segundo'], VERDE), (480, 268, ['Vendida', 'con su resultado'], VERDE), (152, 268, ['Expirada', 'escribe qué faltó'], PIZARRA))]
+    svg('reflejo', 960, 372, 'Los estados de una compra en el reflejo', 'Sin señal, compra armada, espera en el libro, en posición y vendida; si el día termina sin cumplirse las condiciones, queda expirada con lo que faltó.', c)
+
+
+def cartera_real():
+    c = encabezado('El camino de una orden real', 'La Real repite lo que Paper ejecuta: arranca apagada y respeta sus topes en USDT')
+    c += [flecha((202, 212), (232, 212), (232, 128), (262, 128)), flecha((202, 212), (262, 212), color=CIAN), flecha((202, 212), (232, 212), (232, 296), (262, 296), color=ORO), nodo(32, 180, 170, 64, ['Paper ejecuta', 'una orden'], VERDE)]
+    for y, modo, color, renglones in ((104, 'Apagada', PIZARRA, ['No hace nada']), (188, 'Sombra', CIAN, ['MEXC valida la orden', 'sin ejecutarla']), (272, 'Real', ORO, ['Topes y saldo', '50, 10 y 5 USDT'])):
+        c += [nodo(262, y, 130, 48, [modo], color), flecha((392, y + 24), (452, y + 24), color=color), nodo(452, y - 6, 240, 60, renglones, color)]
+    c += [flecha((692, 296), (748, 296), color=VERDE), texto(720, 286, 'alcanza', CENIZA, 13, 'middle'), nodo(748, 266, 180, 60, ['Orden MARKET', 'con id astro + número'], VERDE), flecha((572, 326), (572, 372)), texto(586, 355, 'no alcanza', CENIZA, 14), nodo(452, 372, 240, 60, ['Omitida', 'con su motivo']),
+          flecha((838, 326), (838, 372), color=CIAN), nodo(748, 372, 180, 60, ['Se consulta', 'hasta tener respuesta'], CIAN)]
+    svg('cartera_real', 960, 458, 'El camino de una orden real', 'Cuando Paper ejecuta una orden, la Real apagada no hace nada; en sombra, MEXC valida la orden sin ejecutarla; en real, revisa topes y saldo, y si alcanza manda una orden de mercado con su identificador y la consulta hasta tener respuesta.', c)
+
+
+def arquitectura():
+    corre = ' class="corre"'
+    c = encabezado('Todo corre en la laptop', 'Solo MEXC está afuera: datos de entrada y, con la Real encendida, órdenes firmadas')
+    c += [marco(16, 184, 928, 440, 'Laptop, solo 127.0.0.1'), flecha((483, 150), (483, 204), color=CIAN), rotulo(496, 173, 'sesión HttpOnly', CENIZA, 'start'), flecha((483, 262), (483, 302), color=VERDE), flecha((301, 360), (301, 410), color=ORO), flecha((665, 360), (665, 410), color=ORO),
+          flecha((222, 446), (194, 446), color=CIAN), flecha((380, 446), (404, 446)), flecha((586, 446), (562, 446)), flecha((744, 446), (772, 446)), flecha((258, 482), (258, 573), (194, 573), color=CIAN), flecha((483, 482), (483, 540), color=VERDE),
+          flecha((330, 668), (330, 482), extra=corre), rotulo(342, 651, 'velas diarias', CENIZA, 'start'), flecha((483, 604), (483, 668), color=VERDE, extra=corre), rotulo(495, 651, 'órdenes con topes', CENIZA, 'start'), flecha((665, 668), (665, 482), extra=corre), rotulo(677, 651, 'libro, cada segundo', CENIZA, 'start')]
+    c += [nodo(218, 92, 530, 58, ['Panel en el navegador', 'React y TypeScript: 9 pestañas, Real y Asistente'], CIAN), nodo(218, 204, 530, 58, ['API FastAPI', '40 rutas, 35 con sesión'], CIAN), nodo(218, 302, 530, 58, ['Cartera', '40 agentes independientes'], VERDE),
+          nodo(36, 410, 158, 72, ['models/', 'Ridge y LSTM', 'en NumPy'], CIAN), nodo(222, 410, 158, 72, ['Cerebro diario', 'datos, modelo,', 'LLM y riesgo'], ORO), nodo(404, 410, 158, 72, ['SQLite', '17 tablas']), nodo(586, 410, 158, 72, ['Reflejo', 'cada segundo'], ORO), nodo(772, 410, 152, 72, ['Observatorio', 'solo observa']),
+          nodo(36, 532, 158, 82, ['Ollama', 'qwen3 4b, local', 'gateway con clave'], CIAN), nodo(404, 540, 158, 64, ['Cartera Real', 'apagada por omisión'], VERDE), nodo(218, 668, 530, 58, ['MEXC Spot', 'velas, libro, cuenta y órdenes'])]
+    svg('arquitectura', 960, 752, 'Arquitectura de Astrolabio', 'El panel habla con la API FastAPI, que maneja la cartera de 40 agentes; el cerebro diario usa los modelos en NumPy y Ollama, el reflejo vigila cada segundo, todo se guarda en SQLite y la cartera Real manda a MEXC órdenes con topes.', c, CORRE)
+
+
 def insignia(nombre, izquierda, derecha, color=CIAN):
     wi, wd = 7.4 * len(izquierda) + 22, 7.4 * len(derecha) + 22
     (SALIDA / f'insignia_{nombre}.svg').write_text(
@@ -415,5 +548,6 @@ def insignias():
 
 if __name__ == '__main__':
     portada(); patrimonio(); errores(); dos_modelos(); pesos_ridge(); particion(); embudo(); por_activo(); sesgo_varianza(); insignias()
+    flujo(); aprendizaje(); un_dia(); motor_riesgo(); reflejo(); cartera_real(); arquitectura()
     r, dias, atr, entrada, stop, objetivo = maquina()
     print(f'máquina del tiempo BTC {DATOS["corte"]}: entrada {entrada:,.2f}, ATR {atr:,.2f}, stop {stop:,.2f}, objetivo {objetivo:,.2f}, {r}, {dias} días')

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 456" width="960" height="456" role="img" aria-labelledby="t d">
+<title id="t">El motor de riesgo</title><desc id="d">Siete reglas en orden: acción y activo, bot activo y dato fresco, sin posición, caída y pérdida diaria, señal y ATR, máquina del tiempo, y stop y objetivo. Si todas se cumplen, arma la compra; si una falla, veta.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="454" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">El motor de riesgo</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Se detiene en la primera regla que falle. Los vetos son los de Paper en vivo, al 2 de diciembre (observado)</text>
+<rect x="32" y="226" width="170" height="70" rx="12" fill="#101b29" stroke="#5fc9dc" stroke-width="1.8"/><text x="117.0" y="256.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Propuesta</text><text x="117.0" y="276.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">del LLM</text>
+<path d="M202.0 261.0L241.0 261.0" fill="none" stroke="#5fc9dc" stroke-width="2" stroke-linejoin="round"/><path d="M250.0 261.0L241.0 266.5L241.0 255.5Z" fill="#5fc9dc"/>
+<rect x="250" y="92" width="456" height="338" rx="12" fill="#1d1a10" stroke="#e5be72" stroke-width="1.8"/>
+<circle cx="278.0" cy="123.0" r="13" fill="#e5be72"/>
+<text x="278.0" y="128.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">1</text>
+<text x="304.0" y="128.0" fill="#eef4f8" font-size="15" text-anchor="start" font-weight="400">Acción y activo permitidos</text>
+<text x="690.0" y="128.0" fill="#e5be72" font-size="15" text-anchor="end" font-weight="600"></text>
+<circle cx="278.0" cy="169.0" r="13" fill="#e5be72"/>
+<text x="278.0" y="174.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">2</text>
+<text x="304.0" y="174.0" fill="#eef4f8" font-size="15" text-anchor="start" font-weight="400">Bot activo y dato de 26 h o menos</text>
+<text x="690.0" y="174.0" fill="#e5be72" font-size="15" text-anchor="end" font-weight="600"></text>
+<line x1="264.0" y1="146.0" x2="692.0" y2="146.0" stroke="#3a3320" stroke-width="1"/>
+<circle cx="278.0" cy="215.0" r="13" fill="#e5be72"/>
+<text x="278.0" y="220.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">3</text>
+<text x="304.0" y="220.0" fill="#eef4f8" font-size="15" text-anchor="start" font-weight="400">Sin posición abierta</text>
+<text x="690.0" y="220.0" fill="#e5be72" font-size="15" text-anchor="end" font-weight="600">5 vetos</text>
+<line x1="264.0" y1="192.0" x2="692.0" y2="192.0" stroke="#3a3320" stroke-width="1"/>
+<circle cx="278.0" cy="261.0" r="13" fill="#e5be72"/>
+<text x="278.0" y="266.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">4</text>
+<text x="304.0" y="266.0" fill="#eef4f8" font-size="15" text-anchor="start" font-weight="400">Caída menor que 25 % y pérdida del día menor que 5 %</text>
+<text x="690.0" y="266.0" fill="#e5be72" font-size="15" text-anchor="end" font-weight="600"></text>
+<line x1="264.0" y1="238.0" x2="692.0" y2="238.0" stroke="#3a3320" stroke-width="1"/>
+<circle cx="278.0" cy="307.0" r="13" fill="#e5be72"/>
+<text x="278.0" y="312.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">5</text>
+<text x="304.0" y="312.0" fill="#eef4f8" font-size="15" text-anchor="start" font-weight="400">Señal del modelo y ATR válido</text>
+<text x="690.0" y="312.0" fill="#e5be72" font-size="15" text-anchor="end" font-weight="600"></text>
+<line x1="264.0" y1="284.0" x2="692.0" y2="284.0" stroke="#3a3320" stroke-width="1"/>
+<circle cx="278.0" cy="353.0" r="13" fill="#e5be72"/>
+<text x="278.0" y="358.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">6</text>
+<text x="304.0" y="358.0" fill="#eef4f8" font-size="15" text-anchor="start" font-weight="400">Máquina del tiempo arriba de 0 R</text>
+<text x="690.0" y="358.0" fill="#e5be72" font-size="15" text-anchor="end" font-weight="600">70 vetos</text>
+<line x1="264.0" y1="330.0" x2="692.0" y2="330.0" stroke="#3a3320" stroke-width="1"/>
+<circle cx="278.0" cy="399.0" r="13" fill="#e5be72"/>
+<text x="278.0" y="404.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">7</text>
+<text x="304.0" y="404.0" fill="#eef4f8" font-size="15" text-anchor="start" font-weight="400">Stop abajo del precio y objetivo arriba</text>
+<text x="690.0" y="404.0" fill="#e5be72" font-size="15" text-anchor="end" font-weight="600"></text>
+<line x1="264.0" y1="376.0" x2="692.0" y2="376.0" stroke="#3a3320" stroke-width="1"/>
+<text x="838.0" y="132.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">si las 7 se cumplen</text>
+<path d="M706.0 188.0L739.0 188.0" fill="none" stroke="#39d098" stroke-width="2" stroke-linejoin="round"/><path d="M748.0 188.0L739.0 193.5L739.0 182.5Z" fill="#39d098"/>
+<rect x="748" y="144" width="180" height="88" rx="12" fill="#10231f" stroke="#39d098" stroke-width="1.8"/><text x="838.0" y="173.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Compra armada</text><text x="838.0" y="193.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">con monto, stop</text><text x="838.0" y="213.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">y objetivo</text>
+<text x="838.0" y="284.0" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">si una falla</text>
+<path d="M706.0 340.0L739.0 340.0" fill="none" stroke="#7d90a6" stroke-width="2" stroke-linejoin="round"/><path d="M748.0 340.0L739.0 345.5L739.0 334.5Z" fill="#7d90a6"/>
+<rect x="748" y="296" width="180" height="88" rx="12" fill="#101b29" stroke="#7d90a6" stroke-width="1.8"/><text x="838.0" y="325.5" fill="#eef4f8" font-size="16" text-anchor="middle" font-weight="600">Veto: mantener</text><text x="838.0" y="345.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">con su motivo</text><text x="838.0" y="365.5" fill="#b4c2d0" font-size="14" text-anchor="middle" font-weight="400">escrito</text>
+</svg>
