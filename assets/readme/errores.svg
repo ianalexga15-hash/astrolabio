@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 624" width="960" height="624" role="img" aria-labelledby="t d">
+<title id="t">Error de validación de cada candidato frente al pronóstico cero</title><desc id="d">En Bitcoin el menor error es el de Ridge con alfa 1000, 0.88 por ciento menos que el pronóstico cero; en la cartera solo la LSTM queda por debajo, 0.12 por ciento menos.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="622" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">Por qué Ridge en Bitcoin y LSTM en los otros 39</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">RMSE de validación de cada candidato frente al pronóstico cero: a la izquierda de la línea, menos error (simulado)</text>
+<text x="32.0" y="112.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">Bitcoin: 413 días de validación</text>
+<text x="928.0" y="112.0" fill="#8395a9" font-size="14" text-anchor="end" font-weight="400">mejor de la fila</text>
+<line x1="280.6" y1="126.0" x2="280.6" y2="354.0" stroke="#1b2839" stroke-width="1"/>
+<line x1="586.1" y1="126.0" x2="586.1" y2="354.0" stroke="#1b2839" stroke-width="1"/>
+<line x1="738.9" y1="126.0" x2="738.9" y2="354.0" stroke="#1b2839" stroke-width="1"/>
+<line x1="433.3" y1="122.0" x2="433.3" y2="358.0" stroke="#b4c2d0" stroke-width="1.5"/>
+<text x="32.0" y="150.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Lineal y Ridge, rezagos</text>
+<circle cx="312.5" cy="145.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="308.3" cy="145.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="150.0" fill="#eef4f8" font-size="15" text-anchor="end" font-weight="400">−0.88 %</text>
+<text x="32.0" y="188.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Lineal y Ridge, indicadores</text>
+<circle cx="541.2" cy="183.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="360.3" cy="183.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="318.3" cy="183.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="188.0" fill="#eef4f8" font-size="15" text-anchor="end" font-weight="400">−0.75 %</text>
+<text x="32.0" y="226.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">MLP, rezagos</text>
+<circle cx="569.2" cy="221.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="624.7" cy="221.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="610.3" cy="221.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="401.6" cy="221.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="577.8" cy="221.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="226.0" fill="#eef4f8" font-size="15" text-anchor="end" font-weight="400">−0.21 %</text>
+<text x="32.0" y="264.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">MLP, indicadores</text>
+<circle cx="569.4" cy="259.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="511.0" cy="259.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="502.5" cy="259.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="752.4" cy="259.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="642.0" cy="259.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="264.0" fill="#8395a9" font-size="15" text-anchor="end" font-weight="400">+0.45 %</text>
+<text x="32.0" y="302.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">LSTM, rezagos</text>
+<circle cx="393.1" cy="297.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="380.7" cy="297.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="381.1" cy="297.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="415.0" cy="297.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="388.6" cy="297.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="302.0" fill="#eef4f8" font-size="15" text-anchor="end" font-weight="400">−0.34 %</text>
+<text x="32.0" y="340.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">LSTM, indicadores</text>
+<circle cx="498.3" cy="335.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="410.8" cy="335.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="416.5" cy="335.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="434.5" cy="335.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="350.1" cy="335.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="340.0" fill="#eef4f8" font-size="15" text-anchor="end" font-weight="400">−0.54 %</text>
+<circle cx="299.4" cy="145.0" r="9" fill="#e5be72" stroke="#0a101a" stroke-width="2"/>
+<text x="451.7" y="150.0" fill="#e5be72" font-size="15" text-anchor="start" font-weight="600">Ridge α = 1000: −0.88 %</text>
+<text x="32.0" y="398.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">Cartera: 16,440 ejemplos de validación</text>
+<text x="928.0" y="398.0" fill="#8395a9" font-size="14" text-anchor="end" font-weight="400">mejor de la fila</text>
+<line x1="280.6" y1="412.0" x2="280.6" y2="526.0" stroke="#1b2839" stroke-width="1"/>
+<line x1="586.1" y1="412.0" x2="586.1" y2="526.0" stroke="#1b2839" stroke-width="1"/>
+<line x1="738.9" y1="412.0" x2="738.9" y2="526.0" stroke="#1b2839" stroke-width="1"/>
+<line x1="433.3" y1="408.0" x2="433.3" y2="530.0" stroke="#b4c2d0" stroke-width="1.5"/>
+<text x="32.0" y="436.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Lineal y Ridge</text>
+<circle cx="527.7" cy="431.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="523.2" cy="431.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="507.8" cy="431.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="436.0" fill="#8395a9" font-size="15" text-anchor="end" font-weight="400">+0.49 %</text>
+<text x="32.0" y="474.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">MLP</text>
+<circle cx="465.9" cy="469.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="637.0" cy="469.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="701.1" cy="469.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="588.8" cy="469.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="588.6" cy="469.0" r="6" fill="#7d90a6" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="474.0" fill="#8395a9" font-size="15" text-anchor="end" font-weight="400">+0.21 %</text>
+<text x="32.0" y="512.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">LSTM</text>
+<circle cx="425.4" cy="507.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="427.5" cy="507.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="428.1" cy="507.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="405.4" cy="507.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<circle cx="429.7" cy="507.0" r="6" fill="#5fc9dc" stroke="#0a101a" stroke-width="1.5" opacity=".92"/>
+<text x="928.0" y="512.0" fill="#eef4f8" font-size="15" text-anchor="end" font-weight="400">−0.18 %</text>
+<circle cx="414.8" cy="507.0" r="9" fill="#e5be72" stroke="#0a101a" stroke-width="2"/>
+<text x="463.9" y="512.0" fill="#e5be72" font-size="15" text-anchor="start" font-weight="600">Ensamble de 3 LSTM: −0.12 %</text>
+<text x="280.6" y="552.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">−1 %</text>
+<text x="433.3" y="552.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">pronóstico cero</text>
+<text x="586.1" y="552.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">+1 %</text>
+<text x="738.9" y="552.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">+2 %</text>
+<circle cx="38.0" cy="592.0" r="9" fill="#e5be72"/>
+<text x="54.0" y="597.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">elegido y en operación</text>
+<circle cx="254.0" cy="592.0" r="6" fill="#5fc9dc"/>
+<text x="268.0" y="597.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">menos error que el pronóstico cero</text>
+<circle cx="556.0" cy="592.0" r="6" fill="#7d90a6"/>
+<text x="570.0" y="597.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">más error</text>
+</svg>

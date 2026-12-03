@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d">
+<title id="t">Embudo de decisiones de Paper en vivo</title><desc id="d">De 1043 decisiones, 109 tuvieron señal, 95 fueron propuestas de compra, 20 se autorizaron, 14 se ejecutaron y 1 cerró con ganancia.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="418" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">De cada mil decisiones, muy pocas llegan a operar</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Paper en vivo, 4 de noviembre a 2 de diciembre de 2026 (observado)</text>
+<text x="254.0" y="127.0" fill="#eef4f8" font-size="16" text-anchor="end" font-weight="400">Decisiones en vivo</text>
+<rect x="270.0" y="106.0" width="360.0" height="32.0" rx="4" fill="#5fc9dc"/>
+<text x="642.0" y="128.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">1,043</text>
+<text x="709.0" y="128.0" fill="#8395a9" font-size="14" text-anchor="start" font-weight="400">una por activo y vela diaria</text>
+<text x="254.0" y="177.0" fill="#eef4f8" font-size="16" text-anchor="end" font-weight="400">Señales del modelo</text>
+<rect x="270.0" y="156.0" width="37.6" height="32.0" rx="4" fill="#5fc9dc"/>
+<text x="319.6" y="178.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">109</text>
+<text x="364.6" y="178.0" fill="#8395a9" font-size="14" text-anchor="start" font-weight="400">el pronóstico superó su umbral</text>
+<text x="254.0" y="227.0" fill="#eef4f8" font-size="16" text-anchor="end" font-weight="400">Propuestas de compra del LLM</text>
+<rect x="270.0" y="206.0" width="32.8" height="32.0" rx="4" fill="#5fc9dc"/>
+<text x="314.8" y="228.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">95</text>
+<text x="348.8" y="228.0" fill="#8395a9" font-size="14" text-anchor="start" font-weight="400">en 14 señales propuso mantener</text>
+<text x="254.0" y="277.0" fill="#eef4f8" font-size="16" text-anchor="end" font-weight="400">Autorizadas por el riesgo</text>
+<rect x="270.0" y="256.0" width="6.9" height="32.0" rx="4" fill="#5fc9dc"/>
+<text x="288.9" y="278.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">20</text>
+<text x="322.9" y="278.0" fill="#8395a9" font-size="14" text-anchor="start" font-weight="400">75 vetadas: 70 por la máquina del tiempo</text>
+<text x="254.0" y="327.0" fill="#eef4f8" font-size="16" text-anchor="end" font-weight="400">Compras ejecutadas</text>
+<rect x="270.0" y="306.0" width="4.8" height="32.0" rx="4" fill="#5fc9dc"/>
+<text x="286.8" y="328.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">14</text>
+<text x="320.8" y="328.0" fill="#8395a9" font-size="14" text-anchor="start" font-weight="400">6 expiraron sin cumplir las condiciones</text>
+<text x="254.0" y="377.0" fill="#eef4f8" font-size="16" text-anchor="end" font-weight="400">Cerradas con ganancia</text>
+<rect x="270.0" y="356.0" width="4.0" height="32.0" rx="4" fill="#e5be72"/>
+<text x="286.0" y="378.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">1</text>
+<text x="309.0" y="378.0" fill="#8395a9" font-size="14" text-anchor="start" font-weight="400">de 14 cerradas; las demás, en su stop</text>
+</svg>

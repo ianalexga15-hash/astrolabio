@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 545" width="960" height="545" role="img" aria-labelledby="t d">
+<title id="t">Ridge de Bitcoin y LSTM de la cartera por dentro</title><desc id="d">Ridge: 20 rendimientos entran a una sola neurona lineal. LSTM: 20 días de tres variables entran a tres redes de 8 celdas y se promedian.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="543" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">Los dos modelos por dentro</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">Izquierda, los 20 pesos reales de Ridge; derecha, las tres LSTM que se promedian</text>
+<line x1="478.0" y1="96.0" x2="478.0" y2="528.0" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="112.0" fill="#e5be72" font-size="19" text-anchor="start" font-weight="600">Bitcoin: Ridge</text>
+<text x="32.0" y="136.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">20 entradas, una neurona lineal, 21 parámetros</text>
+<path d="M104 166.0C190 166.0 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="2.04" opacity="0.48"/>
+<circle cx="100.0" cy="166.0" r="5" fill="#eef4f8"/>
+<text x="88.0" y="171.0" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">hace 19 d</text>
+<path d="M104 183.2C190 183.2 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="1.10" opacity="0.39"/>
+<circle cx="100.0" cy="183.2" r="5" fill="#eef4f8"/>
+<path d="M104 200.4C190 200.4 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="2.59" opacity="0.53"/>
+<circle cx="100.0" cy="200.4" r="5" fill="#eef4f8"/>
+<path d="M104 217.6C190 217.6 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="2.12" opacity="0.49"/>
+<circle cx="100.0" cy="217.6" r="5" fill="#eef4f8"/>
+<path d="M104 234.8C190 234.8 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="0.76" opacity="0.36"/>
+<circle cx="100.0" cy="234.8" r="5" fill="#eef4f8"/>
+<path d="M104 252.0C190 252.0 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="2.12" opacity="0.49"/>
+<circle cx="100.0" cy="252.0" r="5" fill="#eef4f8"/>
+<path d="M104 269.2C190 269.2 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="1.69" opacity="0.44"/>
+<circle cx="100.0" cy="269.2" r="5" fill="#eef4f8"/>
+<path d="M104 286.4C190 286.4 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="3.82" opacity="0.65"/>
+<circle cx="100.0" cy="286.4" r="5" fill="#eef4f8"/>
+<path d="M104 303.6C190 303.6 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="1.20" opacity="0.40"/>
+<circle cx="100.0" cy="303.6" r="5" fill="#eef4f8"/>
+<path d="M104 320.8C190 320.8 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="0.96" opacity="0.37"/>
+<circle cx="100.0" cy="320.8" r="5" fill="#eef4f8"/>
+<text x="88.0" y="325.8" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">hace 10 d</text>
+<path d="M104 338.0C190 338.0 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="1.96" opacity="0.47"/>
+<circle cx="100.0" cy="338.0" r="5" fill="#eef4f8"/>
+<path d="M104 355.2C190 355.2 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="2.03" opacity="0.48"/>
+<circle cx="100.0" cy="355.2" r="5" fill="#eef4f8"/>
+<path d="M104 372.4C190 372.4 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="4.30" opacity="0.70"/>
+<circle cx="100.0" cy="372.4" r="5" fill="#eef4f8"/>
+<path d="M104 389.6C190 389.6 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="1.34" opacity="0.41"/>
+<circle cx="100.0" cy="389.6" r="5" fill="#eef4f8"/>
+<path d="M104 406.8C190 406.8 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="1.51" opacity="0.43"/>
+<circle cx="100.0" cy="406.8" r="5" fill="#eef4f8"/>
+<path d="M104 424.0C190 424.0 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="1.39" opacity="0.42"/>
+<circle cx="100.0" cy="424.0" r="5" fill="#eef4f8"/>
+<path d="M104 441.2C190 441.2 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="4.71" opacity="0.74"/>
+<circle cx="100.0" cy="441.2" r="5" fill="#eef4f8"/>
+<path d="M104 458.4C190 458.4 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="0.74" opacity="0.35"/>
+<circle cx="100.0" cy="458.4" r="5" fill="#eef4f8"/>
+<path d="M104 475.6C190 475.6 210 330 266 330" fill="none" stroke="#5fc9dc" stroke-width="3.93" opacity="0.66"/>
+<circle cx="100.0" cy="475.6" r="5" fill="#eef4f8"/>
+<text x="88.0" y="480.6" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">ayer</text>
+<path d="M104 492.8C190 492.8 210 330 266 330" fill="none" stroke="#e5be72" stroke-width="6.38" opacity="0.90"/>
+<circle cx="100.0" cy="492.8" r="5" fill="#eef4f8"/>
+<text x="88.0" y="497.8" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">hoy</text>
+<circle cx="300" cy="330" r="34" fill="#0a101a" stroke="#eef4f8" stroke-width="2.5"/>
+<text x="300.0" y="340.0" fill="#eef4f8" font-size="30" text-anchor="middle" font-weight="400">Σ</text>
+<line x1="334.0" y1="330.0" x2="392.0" y2="330.0" stroke="#eef4f8" stroke-width="2"/>
+<text x="420.0" y="339.0" fill="#eef4f8" font-size="28" text-anchor="middle" font-weight="600">ŷ</text>
+<text x="420.0" y="370.0" fill="#b4c2d0" font-size="15" text-anchor="middle" font-weight="400">&gt; 0.05 %</text>
+<text x="420.0" y="390.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">da señal</text>
+<text x="300.0" y="462.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">cian suma, dorado resta;</text>
+<text x="300.0" y="481.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">el grosor es el tamaño del peso</text>
+<text x="506.0" y="112.0" fill="#5fc9dc" font-size="19" text-anchor="start" font-weight="600">Los otros 39: LSTM con 3 semillas</text>
+<text x="506.0" y="136.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">20 días × 3 variables, 8 celdas, 3 × 393 = 1,179 parámetros</text>
+<text x="506.0" y="171.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">rendimiento</text>
+<rect x="506.0" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.25"/>
+<rect x="517.6" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.28"/>
+<rect x="529.2" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.31"/>
+<rect x="540.8" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.34"/>
+<rect x="552.4" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.37"/>
+<rect x="564.0" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.40"/>
+<rect x="575.6" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.43"/>
+<rect x="587.2" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.46"/>
+<rect x="598.8" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.49"/>
+<rect x="610.4" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.52"/>
+<rect x="622.0" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.55"/>
+<rect x="633.6" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.58"/>
+<rect x="645.2" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.61"/>
+<rect x="656.8" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.64"/>
+<rect x="668.4" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.67"/>
+<rect x="680.0" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.70"/>
+<rect x="691.6" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.73"/>
+<rect x="703.2" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.76"/>
+<rect x="714.8" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.79"/>
+<rect x="726.4" y="176.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.82"/>
+<text x="506.0" y="205.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">distancia a SMA 20</text>
+<rect x="506.0" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.25"/>
+<rect x="517.6" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.28"/>
+<rect x="529.2" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.31"/>
+<rect x="540.8" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.34"/>
+<rect x="552.4" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.37"/>
+<rect x="564.0" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.40"/>
+<rect x="575.6" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.43"/>
+<rect x="587.2" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.46"/>
+<rect x="598.8" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.49"/>
+<rect x="610.4" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.52"/>
+<rect x="622.0" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.55"/>
+<rect x="633.6" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.58"/>
+<rect x="645.2" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.61"/>
+<rect x="656.8" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.64"/>
+<rect x="668.4" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.67"/>
+<rect x="680.0" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.70"/>
+<rect x="691.6" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.73"/>
+<rect x="703.2" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.76"/>
+<rect x="714.8" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.79"/>
+<rect x="726.4" y="210.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.82"/>
+<text x="506.0" y="239.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">volatilidad 20 d</text>
+<rect x="506.0" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.25"/>
+<rect x="517.6" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.28"/>
+<rect x="529.2" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.31"/>
+<rect x="540.8" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.34"/>
+<rect x="552.4" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.37"/>
+<rect x="564.0" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.40"/>
+<rect x="575.6" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.43"/>
+<rect x="587.2" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.46"/>
+<rect x="598.8" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.49"/>
+<rect x="610.4" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.52"/>
+<rect x="622.0" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.55"/>
+<rect x="633.6" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.58"/>
+<rect x="645.2" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.61"/>
+<rect x="656.8" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.64"/>
+<rect x="668.4" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.67"/>
+<rect x="680.0" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.70"/>
+<rect x="691.6" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.73"/>
+<rect x="703.2" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.76"/>
+<rect x="714.8" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.79"/>
+<rect x="726.4" y="244.0" width="9.2" height="13.0" rx="2" fill="#5fc9dc" opacity="0.82"/>
+<text x="506.0" y="290.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">hace 19 d</text>
+<text x="736.0" y="290.0" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">hoy</text>
+<path d="M500 250H494V469" fill="none" stroke="#5fc9dc" stroke-opacity=".7" stroke-width="1.8"/>
+<line x1="494.0" y1="345.0" x2="506.0" y2="345.0" stroke="#5fc9dc" stroke-width="1.8" stroke-opacity=".7"/>
+<rect x="506" y="322" width="236" height="46" rx="8" fill="#101b29" stroke="#5fc9dc" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="520.0" y="342.0" fill="#eef4f8" font-size="14" text-anchor="start" font-weight="400">LSTM, semilla 11</text>
+<circle cx="524.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<circle cx="541.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<circle cx="558.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<circle cx="575.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<circle cx="592.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<circle cx="609.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<circle cx="626.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<circle cx="643.0" cy="355.0" r="5" fill="#5fc9dc"/>
+<text x="664.0" y="359.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">8 celdas</text>
+<path d="M742 345C790 345 790 407 832 407" fill="none" stroke="#eef4f8" stroke-width="1.8"/>
+<circle cx="770.0" cy="345.0" r="6" fill="#eef4f8"/>
+<line x1="494.0" y1="407.0" x2="506.0" y2="407.0" stroke="#5fc9dc" stroke-width="1.8" stroke-opacity=".7"/>
+<rect x="506" y="384" width="236" height="46" rx="8" fill="#101b29" stroke="#5fc9dc" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="520.0" y="404.0" fill="#eef4f8" font-size="14" text-anchor="start" font-weight="400">LSTM, semilla 22</text>
+<circle cx="524.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<circle cx="541.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<circle cx="558.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<circle cx="575.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<circle cx="592.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<circle cx="609.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<circle cx="626.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<circle cx="643.0" cy="417.0" r="5" fill="#5fc9dc"/>
+<text x="664.0" y="421.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">8 celdas</text>
+<path d="M742 407C790 407 790 407 832 407" fill="none" stroke="#eef4f8" stroke-width="1.8"/>
+<circle cx="770.0" cy="407.0" r="6" fill="#eef4f8"/>
+<line x1="494.0" y1="469.0" x2="506.0" y2="469.0" stroke="#5fc9dc" stroke-width="1.8" stroke-opacity=".7"/>
+<rect x="506" y="446" width="236" height="46" rx="8" fill="#101b29" stroke="#5fc9dc" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="520.0" y="466.0" fill="#eef4f8" font-size="14" text-anchor="start" font-weight="400">LSTM, semilla 33</text>
+<circle cx="524.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<circle cx="541.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<circle cx="558.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<circle cx="575.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<circle cx="592.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<circle cx="609.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<circle cx="626.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<circle cx="643.0" cy="479.0" r="5" fill="#5fc9dc"/>
+<text x="664.0" y="483.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">8 celdas</text>
+<path d="M742 469C790 469 790 407 832 407" fill="none" stroke="#eef4f8" stroke-width="1.8"/>
+<circle cx="770.0" cy="469.0" r="6" fill="#eef4f8"/>
+<circle cx="858" cy="407" r="27" fill="#0a101a" stroke="#eef4f8" stroke-width="2.5"/>
+<text x="858.0" y="412.0" fill="#eef4f8" font-size="14" text-anchor="middle" font-weight="400">media</text>
+<text x="858.0" y="462.0" fill="#b4c2d0" font-size="15" text-anchor="middle" font-weight="400">ŷ &gt; 0.4 %</text>
+<text x="858.0" y="482.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">da señal</text>
+</svg>

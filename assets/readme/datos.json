@@ -1,0 +1,1067 @@
+{
+ "corte": "2026-12-02",
+ "nota": "Observado en Paper; velas diarias públicas de MEXC. Lo lee scripts/graficas_readme.py.",
+ "patrimonio": [
+  {
+   "fecha": "2026-11-04",
+   "astrolabio": 100.0,
+   "canasta": 100.0
+  },
+  {
+   "fecha": "2026-11-05",
+   "astrolabio": 100.0,
+   "canasta": 97.8703
+  },
+  {
+   "fecha": "2026-11-06",
+   "astrolabio": 100.0126,
+   "canasta": 98.5712
+  },
+  {
+   "fecha": "2026-11-07",
+   "astrolabio": 100.0006,
+   "canasta": 98.1585
+  },
+  {
+   "fecha": "2026-11-08",
+   "astrolabio": 99.884,
+   "canasta": 96.933
+  },
+  {
+   "fecha": "2026-11-09",
+   "astrolabio": 99.9319,
+   "canasta": 97.4715
+  },
+  {
+   "fecha": "2026-11-10",
+   "astrolabio": 99.8922,
+   "canasta": 97.0794
+  },
+  {
+   "fecha": "2026-11-11",
+   "astrolabio": 99.8733,
+   "canasta": 96.3011
+  },
+  {
+   "fecha": "2026-11-12",
+   "astrolabio": 99.8332,
+   "canasta": 96.1372
+  },
+  {
+   "fecha": "2026-11-13",
+   "astrolabio": 99.7292,
+   "canasta": 94.9086
+  },
+  {
+   "fecha": "2026-11-14",
+   "astrolabio": 99.5385,
+   "canasta": 88.0637
+  },
+  {
+   "fecha": "2026-11-15",
+   "astrolabio": 99.5416,
+   "canasta": 90.4178
+  },
+  {
+   "fecha": "2026-11-16",
+   "astrolabio": 99.538,
+   "canasta": 89.2499
+  },
+  {
+   "fecha": "2026-11-17",
+   "astrolabio": 99.5387,
+   "canasta": 90.4721
+  },
+  {
+   "fecha": "2026-11-18",
+   "astrolabio": 99.5476,
+   "canasta": 88.7225
+  },
+  {
+   "fecha": "2026-11-19",
+   "astrolabio": 99.5448,
+   "canasta": 87.3214
+  },
+  {
+   "fecha": "2026-11-20",
+   "astrolabio": 99.5318,
+   "canasta": 82.8949
+  },
+  {
+   "fecha": "2026-11-21",
+   "astrolabio": 99.5318,
+   "canasta": 83.3068
+  },
+  {
+   "fecha": "2026-11-22",
+   "astrolabio": 99.5318,
+   "canasta": 84.2013
+  },
+  {
+   "fecha": "2026-11-23",
+   "astrolabio": 99.5318,
+   "canasta": 85.2477
+  },
+  {
+   "fecha": "2026-11-24",
+   "astrolabio": 99.5318,
+   "canasta": 83.474
+  },
+  {
+   "fecha": "2026-11-25",
+   "astrolabio": 99.5318,
+   "canasta": 84.6145
+  },
+  {
+   "fecha": "2026-11-26",
+   "astrolabio": 99.5318,
+   "canasta": 85.0135
+  },
+  {
+   "fecha": "2026-11-27",
+   "astrolabio": 99.5318,
+   "canasta": 85.8198
+  },
+  {
+   "fecha": "2026-11-28",
+   "astrolabio": 99.5318,
+   "canasta": 84.3736
+  },
+  {
+   "fecha": "2026-11-29",
+   "astrolabio": 99.5318,
+   "canasta": 84.5379
+  },
+  {
+   "fecha": "2026-11-30",
+   "astrolabio": 99.5318,
+   "canasta": 84.9621
+  },
+  {
+   "fecha": "2026-12-01",
+   "astrolabio": 99.5318,
+   "canasta": 84.8372
+  },
+  {
+   "fecha": "2026-12-02",
+   "astrolabio": 99.5318,
+   "canasta": 83.782
+  }
+ ],
+ "embudo": {
+  "decisiones": 1043,
+  "senales": 109,
+  "propuestas": 95,
+  "rechazadas": 75,
+  "rechazadas_maquina": 70,
+  "autorizadas": 20,
+  "ejecutadas": 14,
+  "expiradas": 6,
+  "cerradas": 14,
+  "ganadoras": 1
+ },
+ "btc_velas": [
+  {
+   "fecha": "2026-08-05",
+   "open": 64112.98,
+   "high": 65000.0,
+   "low": 63900.0,
+   "close": 64659.16
+  },
+  {
+   "fecha": "2026-08-06",
+   "open": 64659.16,
+   "high": 64995.37,
+   "low": 64185.34,
+   "close": 64329.37
+  },
+  {
+   "fecha": "2026-08-07",
+   "open": 64329.37,
+   "high": 65366.58,
+   "low": 64185.34,
+   "close": 64917.08
+  },
+  {
+   "fecha": "2026-08-08",
+   "open": 64917.08,
+   "high": 65192.72,
+   "low": 64800.0,
+   "close": 64958.34
+  },
+  {
+   "fecha": "2026-08-09",
+   "open": 64958.34,
+   "high": 65477.52,
+   "low": 64736.73,
+   "close": 64900.0
+  },
+  {
+   "fecha": "2026-08-10",
+   "open": 64900.0,
+   "high": 65372.97,
+   "low": 63824.58,
+   "close": 63986.13
+  },
+  {
+   "fecha": "2026-08-11",
+   "open": 63986.13,
+   "high": 64493.94,
+   "low": 63250.0,
+   "close": 63616.01
+  },
+  {
+   "fecha": "2026-08-12",
+   "open": 63616.01,
+   "high": 64455.86,
+   "low": 63326.08,
+   "close": 63486.47
+  },
+  {
+   "fecha": "2026-08-13",
+   "open": 63486.47,
+   "high": 64002.84,
+   "low": 62828.04,
+   "close": 63473.25
+  },
+  {
+   "fecha": "2026-08-14",
+   "open": 63473.25,
+   "high": 63603.18,
+   "low": 62558.65,
+   "close": 63034.88
+  },
+  {
+   "fecha": "2026-08-15",
+   "open": 63034.88,
+   "high": 63179.25,
+   "low": 62936.23,
+   "close": 63091.31
+  },
+  {
+   "fecha": "2026-08-16",
+   "open": 63091.31,
+   "high": 63396.31,
+   "low": 62727.2,
+   "close": 62908.98
+  },
+  {
+   "fecha": "2026-08-17",
+   "open": 62908.98,
+   "high": 64590.0,
+   "low": 62758.86,
+   "close": 64526.76
+  },
+  {
+   "fecha": "2026-08-18",
+   "open": 64526.76,
+   "high": 65023.23,
+   "low": 64038.25,
+   "close": 64728.65
+  },
+  {
+   "fecha": "2026-08-19",
+   "open": 64728.65,
+   "high": 70014.72,
+   "low": 64166.65,
+   "close": 69328.45
+  },
+  {
+   "fecha": "2026-08-20",
+   "open": 69328.45,
+   "high": 73386.0,
+   "low": 68916.56,
+   "close": 73007.17
+  },
+  {
+   "fecha": "2026-08-21",
+   "open": 73007.17,
+   "high": 79571.81,
+   "low": 73007.17,
+   "close": 78323.08
+  },
+  {
+   "fecha": "2026-08-22",
+   "open": 78323.08,
+   "high": 78821.48,
+   "low": 76517.39,
+   "close": 77071.79
+  },
+  {
+   "fecha": "2026-08-23",
+   "open": 77071.79,
+   "high": 78030.8,
+   "low": 75541.39,
+   "close": 77738.28
+  },
+  {
+   "fecha": "2026-08-24",
+   "open": 77738.28,
+   "high": 79994.1,
+   "low": 76685.68,
+   "close": 78986.45
+  },
+  {
+   "fecha": "2026-08-25",
+   "open": 78986.45,
+   "high": 81235.12,
+   "low": 77900.0,
+   "close": 78519.77
+  },
+  {
+   "fecha": "2026-08-26",
+   "open": 78519.77,
+   "high": 79230.0,
+   "low": 77624.73,
+   "close": 79015.85
+  },
+  {
+   "fecha": "2026-08-27",
+   "open": 79015.85,
+   "high": 80821.79,
+   "low": 78575.01,
+   "close": 80246.89
+  },
+  {
+   "fecha": "2026-08-28",
+   "open": 80246.89,
+   "high": 81475.0,
+   "low": 76882.61,
+   "close": 77833.26
+  },
+  {
+   "fecha": "2026-08-29",
+   "open": 77833.26,
+   "high": 78318.47,
+   "low": 77375.43,
+   "close": 78232.96
+  },
+  {
+   "fecha": "2026-08-30",
+   "open": 78232.96,
+   "high": 79397.6,
+   "low": 77001.0,
+   "close": 77699.42
+  },
+  {
+   "fecha": "2026-08-31",
+   "open": 77699.42,
+   "high": 79231.5,
+   "low": 77409.6,
+   "close": 78571.97
+  },
+  {
+   "fecha": "2026-09-01",
+   "open": 78571.97,
+   "high": 79203.67,
+   "low": 76420.39,
+   "close": 77430.1
+  },
+  {
+   "fecha": "2026-09-02",
+   "open": 77430.1,
+   "high": 77789.58,
+   "low": 76272.53,
+   "close": 77336.17
+  },
+  {
+   "fecha": "2026-09-03",
+   "open": 77336.17,
+   "high": 82000.0,
+   "low": 76980.0,
+   "close": 81264.31
+  },
+  {
+   "fecha": "2026-09-04",
+   "open": 81264.31,
+   "high": 81420.0,
+   "low": 78680.69,
+   "close": 79646.47
+  },
+  {
+   "fecha": "2026-09-05",
+   "open": 79646.47,
+   "high": 80205.98,
+   "low": 79435.0,
+   "close": 79834.5
+  },
+  {
+   "fecha": "2026-09-06",
+   "open": 79834.5,
+   "high": 80539.99,
+   "low": 79203.59,
+   "close": 80335.92
+  },
+  {
+   "fecha": "2026-09-07",
+   "open": 80335.92,
+   "high": 80428.32,
+   "low": 78701.0,
+   "close": 79110.97
+  },
+  {
+   "fecha": "2026-09-08",
+   "open": 79110.97,
+   "high": 79468.22,
+   "low": 77684.89,
+   "close": 78451.71
+  },
+  {
+   "fecha": "2026-09-09",
+   "open": 78451.71,
+   "high": 79736.9,
+   "low": 77780.63,
+   "close": 78314.15
+  },
+  {
+   "fecha": "2026-09-10",
+   "open": 78314.15,
+   "high": 78543.0,
+   "low": 76500.0,
+   "close": 76568.3
+  },
+  {
+   "fecha": "2026-09-11",
+   "open": 76568.3,
+   "high": 79827.4,
+   "low": 76077.62,
+   "close": 77228.43
+  },
+  {
+   "fecha": "2026-09-12",
+   "open": 77228.43,
+   "high": 77503.28,
+   "low": 77068.5,
+   "close": 77288.99
+  },
+  {
+   "fecha": "2026-09-13",
+   "open": 77288.99,
+   "high": 77429.84,
+   "low": 76509.9,
+   "close": 76842.15
+  },
+  {
+   "fecha": "2026-09-14",
+   "open": 76842.15,
+   "high": 79586.98,
+   "low": 76370.0,
+   "close": 78210.77
+  },
+  {
+   "fecha": "2026-09-15",
+   "open": 78210.77,
+   "high": 78250.0,
+   "low": 74967.71,
+   "close": 75647.66
+  },
+  {
+   "fecha": "2026-09-16",
+   "open": 75647.66,
+   "high": 76550.0,
+   "low": 75080.0,
+   "close": 76199.6
+  },
+  {
+   "fecha": "2026-09-17",
+   "open": 76199.6,
+   "high": 77159.11,
+   "low": 76033.34,
+   "close": 76427.99
+  },
+  {
+   "fecha": "2026-09-18",
+   "open": 76427.99,
+   "high": 81384.6,
+   "low": 76312.5,
+   "close": 80878.67
+  },
+  {
+   "fecha": "2026-09-19",
+   "open": 80878.67,
+   "high": 81926.35,
+   "low": 80840.0,
+   "close": 81252.41
+  },
+  {
+   "fecha": "2026-09-20",
+   "open": 81252.41,
+   "high": 81483.43,
+   "low": 80130.0,
+   "close": 81186.54
+  },
+  {
+   "fecha": "2026-09-21",
+   "open": 81186.54,
+   "high": 87393.22,
+   "low": 80861.36,
+   "close": 86619.03
+  },
+  {
+   "fecha": "2026-09-22",
+   "open": 86619.03,
+   "high": 86700.0,
+   "low": 85125.0,
+   "close": 86196.07
+  },
+  {
+   "fecha": "2026-09-23",
+   "open": 86196.07,
+   "high": 87274.75,
+   "low": 83536.49,
+   "close": 84398.02
+  },
+  {
+   "fecha": "2026-09-24",
+   "open": 84398.02,
+   "high": 85117.0,
+   "low": 82886.8,
+   "close": 84391.72
+  },
+  {
+   "fecha": "2026-09-25",
+   "open": 84391.72,
+   "high": 85253.27,
+   "low": 83204.75,
+   "close": 84101.98
+  },
+  {
+   "fecha": "2026-09-26",
+   "open": 84101.98,
+   "high": 84471.98,
+   "low": 83800.0,
+   "close": 84445.0
+  },
+  {
+   "fecha": "2026-09-27",
+   "open": 84445.0,
+   "high": 85146.94,
+   "low": 84151.41,
+   "close": 84472.01
+  },
+  {
+   "fecha": "2026-09-28",
+   "open": 84472.01,
+   "high": 84985.67,
+   "low": 82577.01,
+   "close": 83493.37
+  },
+  {
+   "fecha": "2026-09-29",
+   "open": 83493.37,
+   "high": 84485.0,
+   "low": 82776.13,
+   "close": 83657.02
+  },
+  {
+   "fecha": "2026-09-30",
+   "open": 83657.02,
+   "high": 85619.3,
+   "low": 82957.82,
+   "close": 83627.36
+  },
+  {
+   "fecha": "2026-10-01",
+   "open": 83627.36,
+   "high": 85239.86,
+   "low": 83185.69,
+   "close": 84863.97
+  },
+  {
+   "fecha": "2026-10-02",
+   "open": 84863.97,
+   "high": 87154.08,
+   "low": 83902.92,
+   "close": 84513.73
+  },
+  {
+   "fecha": "2026-10-03",
+   "open": 84513.73,
+   "high": 85038.43,
+   "low": 84443.9,
+   "close": 84750.96
+  },
+  {
+   "fecha": "2026-10-04",
+   "open": 84750.96,
+   "high": 86778.88,
+   "low": 84722.0,
+   "close": 86515.0
+  },
+  {
+   "fecha": "2026-10-05",
+   "open": 86515.0,
+   "high": 86968.75,
+   "low": 85000.0,
+   "close": 85781.82
+  },
+  {
+   "fecha": "2026-10-06",
+   "open": 85781.82,
+   "high": 86669.23,
+   "low": 84750.65,
+   "close": 85558.53
+  },
+  {
+   "fecha": "2026-10-07",
+   "open": 85558.53,
+   "high": 85602.81,
+   "low": 82800.0,
+   "close": 83324.31
+  },
+  {
+   "fecha": "2026-10-08",
+   "open": 83324.31,
+   "high": 83518.93,
+   "low": 80401.0,
+   "close": 81756.02
+  },
+  {
+   "fecha": "2026-10-09",
+   "open": 81756.02,
+   "high": 83497.85,
+   "low": 81621.56,
+   "close": 82625.26
+  },
+  {
+   "fecha": "2026-10-10",
+   "open": 82625.26,
+   "high": 83163.59,
+   "low": 82550.0,
+   "close": 82999.12
+  },
+  {
+   "fecha": "2026-10-11",
+   "open": 82999.12,
+   "high": 84181.75,
+   "low": 82805.62,
+   "close": 83776.27
+  },
+  {
+   "fecha": "2026-10-12",
+   "open": 83776.27,
+   "high": 84329.28,
+   "low": 81799.83,
+   "close": 81854.09
+  },
+  {
+   "fecha": "2026-10-13",
+   "open": 81854.09,
+   "high": 84140.75,
+   "low": 81055.0,
+   "close": 83160.64
+  },
+  {
+   "fecha": "2026-10-14",
+   "open": 83160.64,
+   "high": 84112.46,
+   "low": 81455.4,
+   "close": 81684.29
+  },
+  {
+   "fecha": "2026-10-15",
+   "open": 81684.29,
+   "high": 82606.71,
+   "low": 79828.45,
+   "close": 82233.68
+  },
+  {
+   "fecha": "2026-10-16",
+   "open": 82233.68,
+   "high": 82926.09,
+   "low": 80823.12,
+   "close": 81602.0
+  },
+  {
+   "fecha": "2026-10-17",
+   "open": 81602.0,
+   "high": 81750.0,
+   "low": 80838.01,
+   "close": 81494.19
+  },
+  {
+   "fecha": "2026-10-18",
+   "open": 81494.19,
+   "high": 82270.31,
+   "low": 80707.54,
+   "close": 82100.72
+  },
+  {
+   "fecha": "2026-10-19",
+   "open": 82100.72,
+   "high": 83130.58,
+   "low": 81763.62,
+   "close": 81940.11
+  },
+  {
+   "fecha": "2026-10-20",
+   "open": 81940.11,
+   "high": 83408.99,
+   "low": 81208.48,
+   "close": 83030.17
+  },
+  {
+   "fecha": "2026-10-21",
+   "open": 83030.17,
+   "high": 84900.0,
+   "low": 82625.28,
+   "close": 84097.41
+  },
+  {
+   "fecha": "2026-10-22",
+   "open": 84097.41,
+   "high": 84379.06,
+   "low": 80950.0,
+   "close": 81418.3
+  },
+  {
+   "fecha": "2026-10-23",
+   "open": 81418.3,
+   "high": 82032.91,
+   "low": 80527.0,
+   "close": 81191.74
+  },
+  {
+   "fecha": "2026-10-24",
+   "open": 81191.74,
+   "high": 81212.9,
+   "low": 79260.63,
+   "close": 80878.79
+  },
+  {
+   "fecha": "2026-10-25",
+   "open": 80878.79,
+   "high": 81009.99,
+   "low": 79857.04,
+   "close": 80160.51
+  },
+  {
+   "fecha": "2026-10-26",
+   "open": 80160.51,
+   "high": 80825.35,
+   "low": 79390.06,
+   "close": 80138.51
+  },
+  {
+   "fecha": "2026-10-27",
+   "open": 80138.51,
+   "high": 81267.5,
+   "low": 79523.87,
+   "close": 80899.98
+  },
+  {
+   "fecha": "2026-10-28",
+   "open": 80899.98,
+   "high": 81805.94,
+   "low": 80410.15,
+   "close": 81341.51
+  },
+  {
+   "fecha": "2026-10-29",
+   "open": 81341.51,
+   "high": 81941.15,
+   "low": 77930.0,
+   "close": 77994.19
+  },
+  {
+   "fecha": "2026-10-30",
+   "open": 77994.19,
+   "high": 78803.82,
+   "low": 76280.0,
+   "close": 77305.0
+  },
+  {
+   "fecha": "2026-10-31",
+   "open": 77305.0,
+   "high": 77737.01,
+   "low": 77064.88,
+   "close": 77519.93
+  },
+  {
+   "fecha": "2026-11-01",
+   "open": 77519.93,
+   "high": 78415.71,
+   "low": 77474.65,
+   "close": 78351.9
+  },
+  {
+   "fecha": "2026-11-02",
+   "open": 78351.9,
+   "high": 78874.93,
+   "low": 76720.95,
+   "close": 76820.39
+  },
+  {
+   "fecha": "2026-11-03",
+   "open": 76820.39,
+   "high": 78055.0,
+   "low": 76399.78,
+   "close": 77458.82
+  },
+  {
+   "fecha": "2026-11-04",
+   "open": 77458.82,
+   "high": 81155.0,
+   "low": 75766.17,
+   "close": 80498.63
+  },
+  {
+   "fecha": "2026-11-05",
+   "open": 80498.63,
+   "high": 80900.0,
+   "low": 75222.0,
+   "close": 76087.64
+  },
+  {
+   "fecha": "2026-11-06",
+   "open": 76087.64,
+   "high": 76421.45,
+   "low": 75000.0,
+   "close": 75840.58
+  },
+  {
+   "fecha": "2026-11-07",
+   "open": 75840.58,
+   "high": 76225.38,
+   "low": 75587.59,
+   "close": 75865.47
+  },
+  {
+   "fecha": "2026-11-08",
+   "open": 75865.47,
+   "high": 76178.78,
+   "low": 73628.8,
+   "close": 74842.71
+  },
+  {
+   "fecha": "2026-11-09",
+   "open": 74842.71,
+   "high": 75600.95,
+   "low": 73753.0,
+   "close": 75346.36
+  },
+  {
+   "fecha": "2026-11-10",
+   "open": 75346.36,
+   "high": 75425.82,
+   "low": 72763.0,
+   "close": 73788.38
+  },
+  {
+   "fecha": "2026-11-11",
+   "open": 73788.38,
+   "high": 74788.61,
+   "low": 73217.09,
+   "close": 74007.14
+  },
+  {
+   "fecha": "2026-11-12",
+   "open": 74007.14,
+   "high": 74219.11,
+   "low": 71150.01,
+   "close": 71466.21
+  },
+  {
+   "fecha": "2026-11-13",
+   "open": 71466.21,
+   "high": 71536.78,
+   "low": 67718.67,
+   "close": 68315.62
+  },
+  {
+   "fecha": "2026-11-14",
+   "open": 68315.62,
+   "high": 68448.84,
+   "low": 63365.44,
+   "close": 64142.08
+  },
+  {
+   "fecha": "2026-11-15",
+   "open": 64142.08,
+   "high": 66118.25,
+   "low": 62071.86,
+   "close": 65351.87
+  },
+  {
+   "fecha": "2026-11-16",
+   "open": 65351.87,
+   "high": 65620.31,
+   "low": 63903.3,
+   "close": 64875.64
+  },
+  {
+   "fecha": "2026-11-17",
+   "open": 64875.64,
+   "high": 65452.98,
+   "low": 63374.0,
+   "close": 64941.69
+  },
+  {
+   "fecha": "2026-11-18",
+   "open": 64941.69,
+   "high": 64987.5,
+   "low": 62100.0,
+   "close": 63071.49
+  },
+  {
+   "fecha": "2026-11-19",
+   "open": 63071.49,
+   "high": 64081.64,
+   "low": 61441.68,
+   "close": 61980.45
+  },
+  {
+   "fecha": "2026-11-20",
+   "open": 61980.45,
+   "high": 62617.05,
+   "low": 58000.0,
+   "close": 58954.52
+  },
+  {
+   "fecha": "2026-11-21",
+   "open": 58954.52,
+   "high": 60940.0,
+   "low": 55230.0,
+   "close": 60212.44
+  },
+  {
+   "fecha": "2026-11-22",
+   "open": 60212.44,
+   "high": 61635.0,
+   "low": 58786.89,
+   "close": 61269.15
+  },
+  {
+   "fecha": "2026-11-23",
+   "open": 61269.15,
+   "high": 64617.98,
+   "low": 60400.0,
+   "close": 61279.98
+  },
+  {
+   "fecha": "2026-11-24",
+   "open": 61279.98,
+   "high": 61660.0,
+   "low": 59276.68,
+   "close": 59830.51
+  },
+  {
+   "fecha": "2026-11-25",
+   "open": 59830.51,
+   "high": 60555.0,
+   "low": 57326.21,
+   "close": 60454.44
+  },
+  {
+   "fecha": "2026-11-26",
+   "open": 60454.44,
+   "high": 61600.0,
+   "low": 59950.0,
+   "close": 60558.89
+  },
+  {
+   "fecha": "2026-11-27",
+   "open": 60558.89,
+   "high": 62186.14,
+   "low": 58855.67,
+   "close": 59922.62
+  },
+  {
+   "fecha": "2026-11-28",
+   "open": 59922.62,
+   "high": 60268.22,
+   "low": 58950.0,
+   "close": 59376.18
+  },
+  {
+   "fecha": "2026-11-29",
+   "open": 59376.18,
+   "high": 60931.88,
+   "low": 58300.77,
+   "close": 60015.69
+  },
+  {
+   "fecha": "2026-11-30",
+   "open": 60015.69,
+   "high": 60643.69,
+   "low": 57882.88,
+   "close": 59607.11
+  },
+  {
+   "fecha": "2026-12-01",
+   "open": 59607.11,
+   "high": 61483.14,
+   "low": 59268.51,
+   "close": 59699.69
+  },
+  {
+   "fecha": "2026-12-02",
+   "open": 59699.69,
+   "high": 60704.33,
+   "low": 58804.4,
+   "close": 58934.37
+  }
+ ],
+ "btc_rechazos": [
+  {
+   "fecha": "2026-11-13",
+   "pronostico": 0.002214,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 10% de las veces y al stop 90%; en promedio deja -0.37 R."
+  },
+  {
+   "fecha": "2026-11-14",
+   "pronostico": 0.001931,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 11% de las veces y al stop 89%; en promedio deja -0.42 R."
+  },
+  {
+   "fecha": "2026-11-16",
+   "pronostico": 0.001649,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 11% de las veces y al stop 89%; en promedio deja -0.41 R."
+  },
+  {
+   "fecha": "2026-11-18",
+   "pronostico": 0.002695,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 4% de las veces y al stop 95%; en promedio deja -0.65 R."
+  },
+  {
+   "fecha": "2026-11-19",
+   "pronostico": 0.001932,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 5% de las veces y al stop 95%; en promedio deja -0.65 R."
+  },
+  {
+   "fecha": "2026-11-24",
+   "pronostico": 0.002708,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 1% de las veces y al stop 98%; en promedio deja -0.80 R."
+  },
+  {
+   "fecha": "2026-11-25",
+   "pronostico": 0.000614,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 2% de las veces y al stop 98%; en promedio deja -0.79 R."
+  },
+  {
+   "fecha": "2026-11-27",
+   "pronostico": 0.002421,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 2 % de las veces y al stop 98 %; en promedio deja -0.79 R."
+  },
+  {
+   "fecha": "2026-11-29",
+   "pronostico": 0.000608,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 2 % de las veces y al stop 98 %; en promedio deja -0.78 R."
+  },
+  {
+   "fecha": "2026-11-30",
+   "pronostico": 0.001911,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 1 % de las veces y al stop 99 %; en promedio deja -0.80 R."
+  },
+  {
+   "fecha": "2026-12-01",
+   "pronostico": 0.002764,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 1 % de las veces y al stop 99 %; en promedio deja -0.80 R."
+  },
+  {
+   "fecha": "2026-12-02",
+   "pronostico": 0.000737,
+   "motivo": "Máquina del tiempo: repitiendo los próximos días con sus últimas velas, esta compra llega primero al objetivo 1 % de las veces y al stop 99 %; en promedio deja -0.81 R."
+  }
+ ]
+}

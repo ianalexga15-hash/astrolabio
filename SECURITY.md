@@ -1,12 +1,12 @@
 # Seguridad
 
-Astrolabio es un proyecto personal que opera en modo **Paper**, con dinero virtual. Aquí está qué se protege y cómo, qué hacer si una clave se filtra y cómo avisar de un problema.
+Astrolabio es un proyecto personal con dos carteras: **Paper**, con dinero virtual, y **Real**, en la cuenta Spot de MEXC, que arranca apagada y solo se enciende desde el panel. Aquí está qué se protege y cómo, qué hacer si una clave se filtra y cómo avisar de un problema.
 
 ## Qué nunca entra al repositorio
 
 | Qué | Dónde vive | Por qué |
 | --- | --- | --- |
-| Claves del panel, del gateway del LLM y de MEXC | `.env`, solo en esta laptop | Con ellas se entra al panel o se lee la cuenta. `.env.example` trae los nombres, sin valores |
+| Claves del panel, del gateway del LLM y de MEXC | `.env`, solo en esta laptop | Con ellas se entra al panel, se lee la cuenta o se manda una orden. `.env.example` trae los nombres, sin valores |
 | Base del bot (`data/bot.sqlite3` y la del observatorio) | `data/` | Guarda la huella de tu contraseña, las sesiones y las operaciones |
 | Texto extraído de un libro | `tmp/` | Tiene derechos de autor |
 | Skills de terceros | `.claude/skills/` | No son del proyecto |

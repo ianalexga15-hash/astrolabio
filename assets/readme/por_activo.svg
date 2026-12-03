@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 412" width="960" height="412" role="img" aria-labelledby="t d">
+<title id="t">Error de la LSTM por activo frente al pronóstico cero</title><desc id="d">20 de 40 activos del entrenamiento tienen menos error que el pronóstico cero.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="410" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">La LSTM, activo por activo</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">RMSE de validación frente al pronóstico cero: 20 de 40 activos con menos error (simulado)</text>
+<line x1="66.0" y1="330.0" x2="934.0" y2="330.0" stroke="#1b2839" stroke-width="1"/>
+<text x="58.0" y="335.0" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">−2 %</text>
+<line x1="66.0" y1="255.3" x2="934.0" y2="255.3" stroke="#1b2839" stroke-width="1"/>
+<text x="58.0" y="260.3" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">−1 %</text>
+<line x1="66.0" y1="180.7" x2="934.0" y2="180.7" stroke="#b4c2d0" stroke-width="1.2"/>
+<text x="58.0" y="185.7" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">0</text>
+<line x1="66.0" y1="106.0" x2="934.0" y2="106.0" stroke="#1b2839" stroke-width="1"/>
+<text x="58.0" y="111.0" fill="#8395a9" font-size="13" text-anchor="end" font-weight="400">+1 %</text>
+<rect x="69.0" y="180.7" width="15.7" height="134.1" rx="2" fill="#5fc9dc"/>
+<g transform="translate(80.8 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">XLM</text></g>
+<rect x="90.7" y="180.7" width="15.7" height="110.2" rx="2" fill="#5fc9dc"/>
+<g transform="translate(102.5 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">XRP</text></g>
+<rect x="112.4" y="180.7" width="15.7" height="59.1" rx="2" fill="#5fc9dc"/>
+<g transform="translate(124.2 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">DOGE</text></g>
+<rect x="134.1" y="180.7" width="15.7" height="47.1" rx="2" fill="#5fc9dc"/>
+<g transform="translate(145.9 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">SUI</text></g>
+<rect x="155.8" y="180.7" width="15.7" height="45.6" rx="2" fill="#5fc9dc"/>
+<g transform="translate(167.7 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ETH</text></g>
+<rect x="177.5" y="180.7" width="15.7" height="41.5" rx="2" fill="#5fc9dc"/>
+<g transform="translate(189.3 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">BONK</text></g>
+<rect x="199.2" y="180.7" width="15.7" height="37.7" rx="2" fill="#5fc9dc"/>
+<g transform="translate(211.0 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">TAO</text></g>
+<rect x="220.9" y="180.7" width="15.7" height="24.2" rx="2" fill="#5fc9dc"/>
+<g transform="translate(232.8 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">PENDLE</text></g>
+<rect x="242.6" y="180.7" width="15.7" height="22.6" rx="2" fill="#5fc9dc"/>
+<g transform="translate(254.4 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ETHFI</text></g>
+<rect x="264.3" y="180.7" width="15.7" height="20.4" rx="2" fill="#5fc9dc"/>
+<g transform="translate(276.1 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">QNT</text></g>
+<rect x="286.0" y="180.7" width="15.7" height="16.5" rx="2" fill="#5fc9dc"/>
+<g transform="translate(297.9 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ADA</text></g>
+<rect x="307.7" y="180.7" width="15.7" height="15.2" rx="2" fill="#5fc9dc"/>
+<g transform="translate(319.6 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">PEPE</text></g>
+<rect x="329.4" y="180.7" width="15.7" height="14.8" rx="2" fill="#5fc9dc"/>
+<g transform="translate(341.2 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">SOL</text></g>
+<rect x="351.1" y="180.7" width="15.7" height="14.4" rx="2" fill="#5fc9dc"/>
+<g transform="translate(362.9 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ENA</text></g>
+<rect x="372.8" y="180.7" width="15.7" height="12.4" rx="2" fill="#5fc9dc"/>
+<g transform="translate(384.7 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">BDX</text></g>
+<rect x="394.5" y="180.7" width="15.7" height="9.2" rx="2" fill="#5fc9dc"/>
+<g transform="translate(406.4 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ZIG</text></g>
+<rect x="416.2" y="180.7" width="15.7" height="7.6" rx="2" fill="#5fc9dc"/>
+<g transform="translate(428.1 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">DOT</text></g>
+<rect x="437.9" y="180.7" width="15.7" height="7.3" rx="2" fill="#5fc9dc"/>
+<g transform="translate(449.8 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">BTC</text></g>
+<rect x="459.6" y="180.7" width="15.7" height="1.3" rx="2" fill="#5fc9dc"/>
+<g transform="translate(471.4 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">GRAM</text></g>
+<rect x="481.3" y="180.7" width="15.7" height="0.8" rx="2" fill="#5fc9dc"/>
+<g transform="translate(493.2 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">DASH</text></g>
+<rect x="503.0" y="179.7" width="15.7" height="1.0" rx="2" fill="#7d90a6"/>
+<g transform="translate(514.9 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">LINK</text></g>
+<rect x="524.7" y="177.8" width="15.7" height="2.9" rx="2" fill="#7d90a6"/>
+<g transform="translate(536.6 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">MX</text></g>
+<rect x="546.4" y="176.3" width="15.7" height="4.4" rx="2" fill="#7d90a6"/>
+<g transform="translate(558.2 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">UNI</text></g>
+<rect x="568.1" y="174.6" width="15.7" height="6.1" rx="2" fill="#7d90a6"/>
+<g transform="translate(579.9 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">XMR</text></g>
+<rect x="589.8" y="168.4" width="15.7" height="12.2" rx="2" fill="#7d90a6"/>
+<g transform="translate(601.6 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">SHIB</text></g>
+<rect x="611.5" y="168.1" width="15.7" height="12.6" rx="2" fill="#7d90a6"/>
+<g transform="translate(623.4 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">FET</text></g>
+<rect x="633.2" y="165.7" width="15.7" height="15.0" rx="2" fill="#7d90a6"/>
+<g transform="translate(645.0 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">CAKE</text></g>
+<rect x="654.9" y="165.5" width="15.7" height="15.2" rx="2" fill="#7d90a6"/>
+<g transform="translate(666.8 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ZANO</text></g>
+<rect x="676.6" y="163.0" width="15.7" height="17.6" rx="2" fill="#7d90a6"/>
+<g transform="translate(688.5 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">STRK</text></g>
+<rect x="698.3" y="161.0" width="15.7" height="19.6" rx="2" fill="#7d90a6"/>
+<g transform="translate(710.1 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ATOM</text></g>
+<rect x="720.0" y="157.5" width="15.7" height="23.1" rx="2" fill="#7d90a6"/>
+<g transform="translate(731.9 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">TIA</text></g>
+<rect x="741.7" y="157.1" width="15.7" height="23.6" rx="2" fill="#7d90a6"/>
+<g transform="translate(753.5 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">FIL</text></g>
+<rect x="763.4" y="157.0" width="15.7" height="23.6" rx="2" fill="#7d90a6"/>
+<g transform="translate(775.2 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">BNB</text></g>
+<rect x="785.1" y="156.4" width="15.7" height="24.3" rx="2" fill="#7d90a6"/>
+<g transform="translate(797.0 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">INJ</text></g>
+<rect x="806.8" y="151.5" width="15.7" height="29.2" rx="2" fill="#7d90a6"/>
+<g transform="translate(818.6 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">LTC</text></g>
+<rect x="828.5" y="146.6" width="15.7" height="34.0" rx="2" fill="#7d90a6"/>
+<g transform="translate(840.4 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">NEAR</text></g>
+<rect x="850.2" y="143.0" width="15.7" height="37.7" rx="2" fill="#7d90a6"/>
+<g transform="translate(862.0 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ARB</text></g>
+<rect x="871.9" y="142.3" width="15.7" height="38.4" rx="2" fill="#7d90a6"/>
+<g transform="translate(883.8 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">BCH</text></g>
+<rect x="893.6" y="142.3" width="15.7" height="38.4" rx="2" fill="#7d90a6"/>
+<g transform="translate(905.5 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">ZEC</text></g>
+<rect x="915.3" y="127.0" width="15.7" height="53.7" rx="2" fill="#7d90a6"/>
+<g transform="translate(927.1 342) rotate(-90)"><text x="0.0" y="0.0" fill="#b4c2d0" font-size="12" text-anchor="end" font-weight="400">TRX</text></g>
+<circle cx="700.0" cy="63.0" r="6" fill="#5fc9dc"/>
+<text x="712.0" y="68.0" fill="#b4c2d0" font-size="14" text-anchor="start" font-weight="400">menos error</text>
+<circle cx="818.0" cy="63.0" r="6" fill="#7d90a6"/>
+<text x="830.0" y="68.0" fill="#b4c2d0" font-size="14" text-anchor="start" font-weight="400">más error</text>
+</svg>

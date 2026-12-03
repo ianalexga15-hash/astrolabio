@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="t d">
+<title id="t">Partición de los datos en TR, VA y TE</title><desc id="d">Bitcoin: 1,927 días de entrenamiento, 413 de validación y 414 de prueba. Cartera: 50,076, 16,440 y 16,520 ejemplos.</desc>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="348" rx="14" fill="#0a101a" stroke="#22324a" stroke-width="1.5"/>
+<text x="32.0" y="42.0" fill="#eef4f8" font-size="22" text-anchor="start" font-weight="600">Partición por fecha, nunca al azar</text>
+<text x="32.0" y="68.0" fill="#b4c2d0" font-size="15" text-anchor="start" font-weight="400">TR aprende, VA elige y TE se abre una sola vez; después, Paper en vivo</text>
+<line x1="196.2" y1="96.0" x2="196.2" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="196.2" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2019</text>
+<line x1="287.9" y1="96.0" x2="287.9" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="287.9" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2020</text>
+<line x1="379.9" y1="96.0" x2="379.9" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="379.9" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2021</text>
+<line x1="471.5" y1="96.0" x2="471.5" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="471.5" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2022</text>
+<line x1="563.2" y1="96.0" x2="563.2" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="563.2" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2023</text>
+<line x1="654.9" y1="96.0" x2="654.9" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="654.9" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2024</text>
+<line x1="746.9" y1="96.0" x2="746.9" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="746.9" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2025</text>
+<line x1="838.6" y1="96.0" x2="838.6" y2="306.0" stroke="#1b2839" stroke-width="1"/>
+<text x="838.6" y="328.0" fill="#8395a9" font-size="14" text-anchor="middle" font-weight="400">2026</text>
+<text x="32.0" y="135.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">Bitcoin</text>
+<text x="32.0" y="157.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">TE abierta una vez</text>
+<rect x="226.1" y="108.0" width="481.8" height="46.0" rx="4" fill="#7d90a6"/>
+<text x="467.0" y="128.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">TR</text>
+<text x="467.0" y="146.0" fill="#06101a" font-size="14" text-anchor="middle" font-weight="500">1,927 días</text>
+<rect x="710.2" y="108.0" width="101.5" height="46.0" rx="4" fill="#5fc9dc"/>
+<text x="760.9" y="128.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">VA</text>
+<text x="760.9" y="146.0" fill="#06101a" font-size="14" text-anchor="middle" font-weight="500">413</text>
+<rect x="813.9" y="108.0" width="101.7" height="46.0" rx="4" fill="#e5be72"/>
+<text x="864.8" y="128.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">TE</text>
+<text x="864.8" y="146.0" fill="#06101a" font-size="14" text-anchor="middle" font-weight="500">414</text>
+<text x="32.0" y="213.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">Cartera</text>
+<text x="32.0" y="235.0" fill="#8395a9" font-size="13" text-anchor="start" font-weight="400">TE sin abrir</text>
+<rect x="163.1" y="186.0" width="543.6" height="46.0" rx="4" fill="#7d90a6"/>
+<text x="434.9" y="206.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">TR</text>
+<text x="434.9" y="224.0" fill="#06101a" font-size="14" text-anchor="middle" font-weight="500">50,076 ejemplos</text>
+<rect x="708.9" y="186.0" width="101.0" height="46.0" rx="4" fill="#5fc9dc"/>
+<text x="759.4" y="206.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">VA</text>
+<text x="759.4" y="224.0" fill="#06101a" font-size="14" text-anchor="middle" font-weight="500">16,440</text>
+<rect x="812.2" y="186.0" width="101.5" height="46.0" rx="4" fill="#e5be72"/>
+<text x="862.9" y="206.0" fill="#06101a" font-size="15" text-anchor="middle" font-weight="700">TE</text>
+<text x="862.9" y="224.0" fill="#06101a" font-size="14" text-anchor="middle" font-weight="500">16,520</text>
+<text x="32.0" y="287.0" fill="#eef4f8" font-size="17" text-anchor="start" font-weight="600">Paper</text>
+<rect x="915.7" y="268.0" width="7.0" height="28.0" rx="3" fill="#39d098"/>
+<text x="907.7" y="287.0" fill="#b4c2d0" font-size="14" text-anchor="end" font-weight="400">observado desde el 2026-11-04</text>
+</svg>
